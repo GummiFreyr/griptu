@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gríptu – tilboð á Íslandi</title>
+  <meta name="description" content="Finndu bestu tilboðin á Íslandi á einum stað. Einfalt og fljótlegt.">
+  <meta name="theme-color" content="#F6EFE6">
+  <meta property="og:title" content="Gríptu – tilboð á Íslandi">
+  <meta property="og:description" content="Finndu bestu tilboðin á Íslandi á einum stað.">
+  <meta property="og:locale" content="is_IS">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">%</span>
+      <div>
+        <h1>Gríptu</h1>
+        <p>Tilboð á Íslandi</p>
+      </div>
+    </div>
+    <label class="search-wrap">
+      <span class="sr">Leita</span>
+      <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input id="q" type="search" placeholder="Leita að tilboði…" autocomplete="off">
+    </label>
+  </header>
+
+  <div class="filters">
+    <div class="chips" id="cats" role="tablist" aria-label="Flokkar"></div>
+    <div class="row">
+      <label class="sort-wrap">
+        <span class="sr">Raða</span>
+        <select id="sort" aria-label="Raða tilboðum">
+          <option value="discount" selected>Mest afsláttur</option>
+          <option value="price">Lægsta verð</option>
+          <option value="newest">Nýjast</option>
+        </select>
+      </label>
+      <div class="chips sources" id="sources" aria-label="Seljendur"></div>
+    </div>
+  </div>
+
+  <main>
+    <section id="hot-wrap" class="hot-wrap" hidden>
+      <h2>Heitustu tilboðin</h2>
+      <div id="hot" class="hot-track"></div>
+    </section>
+
+    <section>
+      <h2 id="list-title">Öll tilboð</h2>
+      <div id="list" class="grid"></div>
+      <p id="empty" class="empty" hidden>Ekkert fannst. Prófaðu annað leitarorð eða flokk.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p id="updated"></p>
+    <p class="note">Verð og gildistími geta breyst – skoðaðu á síðu seljanda.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
