@@ -251,7 +251,7 @@ async function start() {
   renderChips(document.getElementById("cats"), CATS, state.cat, () => {});
   renderChips(document.getElementById("sources"), SOURCES, state.source, () => {});
   try {
-    const res = await fetch("./deals.json", { cache: "no-store" });
+    const res = await fetch("./deals.json?t=" + Date.now(), { cache: "no-store" });
     if (!res.ok) throw new Error("Gat ekki sótt tilboð");
     const data = await res.json();
     const deals = (data.deals || []).filter(hasDiscount).map((d) => ({ ...d, _cat: categorize(d) }));
