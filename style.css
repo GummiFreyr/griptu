@@ -167,12 +167,16 @@ h2 {
 .media {
   position: relative;
   aspect-ratio: 16 / 10;
-  background: var(--bg-2);
+  background: #FFF8F3;
   overflow: hidden;
 }
 .media img {
-  width: 100%; height: 100%;
-  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  padding: 14px;
+  box-sizing: border-box;
 }
 .media .ph {
   width: 100%; height: 100%;

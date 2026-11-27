@@ -308,7 +308,7 @@ def scrape_netto() -> list[dict[str, Any]]:
         img = card.select_one("img")
         image = None
         if img:
-            image = img.get("src") or (img.get("srcset") or "").split(" ")[0]
+            image = _largest_src(img)
         category = desc or "Matvörur"
         if unit:
             category = f"{category} · {unit}" if desc else unit
@@ -327,6 +327,27 @@ def scrape_netto() -> list[dict[str, Any]]:
             listed_at=None,
         ))
     return deals
+
+
+
+def _largest_src(img) -> str | None:
+    """Pick the widest candidate from srcset, falling back to src."""
+    best_url, best_w = img.get("src"), -1
+    for part in (img.get("srcset") or "").split(","):
+        part = part.strip()
+        if not part:
+            continue
+        bits = part.rsplit(" ", 1)
+        url = bits[0]
+        width = 0
+        if len(bits) == 2 and bits[1].endswith("w"):
+            try:
+                width = int(bits[1][:-1])
+            except ValueError:
+                width = 0
+        if width >= best_w and url:
+            best_w, best_url = width, url
+    return best_url
 
 
 # ----- Elko: public Algolia index, key taken from elko.is/utsala HTML -----
@@ -413,7 +434,7 @@ def scrape_elko() -> list[dict[str, Any]]:
             url = f"https://elko.is/vorur/{slug}/{sku}" if slug and sku else "https://elko.is/utsala"
             first = hit.get("firstImage") or {}
             imgs = first.get("image") or {}
-            image = imgs.get("webpS") or imgs.get("jpgS") or imgs.get("webpL") or imgs.get("jpgL")
+            image = imgs.get("webpL") or imgs.get("jpgL") or imgs.get("webpS") or imgs.get("jpgS")
             deals.append(deal(
                 id=f"elko:{sku}",
                 source="elko",
