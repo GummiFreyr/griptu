@@ -8,47 +8,55 @@
   <meta http-equiv="Cache-Control" content="no-cache">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Gríptu">
   <meta property="og:title" content="Gríptu – tilboð á Íslandi">
   <meta property="og:description" content="Finndu bestu tilboðin á Íslandi á einum stað.">
   <meta property="og:locale" content="is_IS">
+  <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-  <link rel="stylesheet" href="./style.css?v=3">
+  <link rel="stylesheet" href="./style.css?v=4">
 </head>
-<body>
+<body class="tab-home">
+  <div id="install" class="install" hidden>
+    <p>Til að nota Gríptu eins og app: <strong>Deildu → Bæta við heimaskjá</strong></p>
+    <button type="button" id="install-dismiss" aria-label="Loka">×</button>
+  </div>
+
   <header class="top">
     <div class="brand">
       <span class="logo" aria-hidden="true">%</span>
       <div>
-        <h1>Gríptu</h1>
-        <p>Tilboð á Íslandi</p>
+        <h1 id="app-title">Gríptu</h1>
+        <p id="tagline">Tilboð á Íslandi</p>
       </div>
     </div>
-    <label class="search-wrap">
+    <label class="search-wrap" id="search-wrap">
       <span class="sr">Leita</span>
       <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
         <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
       </svg>
-      <input id="q" type="search" placeholder="Leita að tilboði…" autocomplete="off">
+      <input id="q" type="search" placeholder="Leita að tilboði…" autocomplete="off" enterkeyhint="search">
     </label>
-  </header>
-
-  <div class="filters">
-    <div class="chips" id="cats" role="tablist" aria-label="Flokkar"></div>
-    <div class="row">
-      <label class="sort-wrap">
-        <span class="sr">Raða</span>
-        <select id="sort" aria-label="Raða tilboðum">
-          <option value="discount" selected>Mest afsláttur</option>
-          <option value="price">Lægsta verð</option>
-          <option value="newest">Nýjast</option>
-        </select>
-      </label>
-      <div class="chips sources" id="sources" aria-label="Seljendur"></div>
+    <div class="filters" id="filters">
+      <div class="chips" id="cats" role="tablist" aria-label="Flokkar"></div>
+      <div class="row">
+        <label class="sort-wrap">
+          <span class="sr">Raða</span>
+          <select id="sort" aria-label="Raða tilboðum">
+            <option value="discount" selected>Mest afsláttur</option>
+            <option value="price">Lægsta verð</option>
+            <option value="newest">Nýjast</option>
+          </select>
+        </label>
+        <div class="chips sources" id="sources" aria-label="Seljendur"></div>
+      </div>
     </div>
-  </div>
+  </header>
 
   <main>
     <section id="hot-wrap" class="hot-wrap" hidden>
@@ -58,7 +66,12 @@
 
     <section>
       <h2 id="list-title">Öll tilboð</h2>
-      <div id="list" class="grid"></div>
+      <div id="list" class="grid">
+        <div class="skel" aria-hidden="true"><div class="skel-media"></div><div class="skel-lines"><i></i><i></i></div></div>
+        <div class="skel" aria-hidden="true"><div class="skel-media"></div><div class="skel-lines"><i></i><i></i></div></div>
+        <div class="skel" aria-hidden="true"><div class="skel-media"></div><div class="skel-lines"><i></i><i></i></div></div>
+      </div>
+      <div id="more" class="sentinel" hidden></div>
       <p id="empty" class="empty" hidden>Ekkert fannst. Prófaðu annað leitarorð eða flokk.</p>
     </section>
   </main>
@@ -68,6 +81,58 @@
     <p class="note">Verð og gildistími geta breyst – skoðaðu á síðu seljanda.</p>
   </footer>
 
-  <script src="./app.js?v=3"></script>
+  <nav class="tabbar" role="tablist" aria-label="Flakk">
+    <button type="button" class="tab is-on" data-tab="home" aria-selected="true">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 10.8L12 4l8 6.8V20a1 1 0 0 1-1 1h-5.2v-6.2H9.2V21H5a1 1 0 0 1-1-1v-9.2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </svg>
+      <span>Heim</span>
+    </button>
+    <button type="button" class="tab" data-tab="search" aria-selected="false">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M20 20l-3.6-3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <span>Leita</span>
+    </button>
+    <button type="button" class="tab" data-tab="saved" aria-selected="false">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 20s-7.1-4.35-9.25-8.15C1.2 9.2 2.15 5.9 5.45 5.2c1.85-.4 3.7.5 6.55 2.75 2.85-2.25 4.7-3.15 6.55-2.75 3.3.7 4.25 4 2.7 6.65C19.1 15.65 12 20 12 20z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </svg>
+      <span>Vistað</span>
+    </button>
+  </nav>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-backdrop" id="sheet-backdrop"></div>
+    <div class="sheet-panel" id="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-grab" id="sheet-grab">
+        <span class="sheet-handle"></span>
+      </div>
+      <button type="button" class="sheet-x" id="sheet-close" aria-label="Loka">
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+          <path d="M2 2l8 8M10 2L2 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="sheet-media" id="sheet-media"></div>
+      <div class="sheet-body">
+        <div class="sheet-kicker" id="sheet-source"></div>
+        <h2 id="sheet-title"></h2>
+        <div class="prices" id="sheet-prices"></div>
+        <p class="sheet-exp" id="sheet-exp" hidden></p>
+        <div class="sheet-actions">
+          <button type="button" class="save-btn" id="sheet-save">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 20s-7.1-4.35-9.25-8.15C1.2 9.2 2.15 5.9 5.45 5.2c1.85-.4 3.7.5 6.55 2.75 2.85-2.25 4.7-3.15 6.55-2.75 3.3.7 4.25 4 2.7 6.65C19.1 15.65 12 20 12 20z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+            <span>Vista</span>
+          </button>
+          <a class="cta" id="sheet-open" target="_blank" rel="noopener noreferrer">Opna tilboð</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=4"></script>
 </body>
 </html>
