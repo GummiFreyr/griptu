@@ -162,8 +162,9 @@ function cardHTML(d) {
   const old = d.old_price_isk && d.price_isk && d.old_price_isk > d.price_isk
     ? `<span class="old">${isk(d.old_price_isk)}</span>` : "";
   const price = d.price_isk != null ? `<span class="price">${isk(d.price_isk)}</span>` : "";
+  const fill = d.source === "hopkaup" || d.source === "aha";
   return `<a class="card" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">
-    <div class="media">
+    <div class="media ${fill ? "is-fill" : "is-product"}">
       ${img}
       <span class="source-pill"><span class="dot ${esc(d.source)}"></span>${esc(src)}</span>
       ${pct ? `<span class="badge">${pct}</span>` : ""}
