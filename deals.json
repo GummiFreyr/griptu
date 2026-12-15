@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T23:38:47Z",
+  "generated_at": "2026-12-15T17:11:03Z",
   "timezone": "UTC",
-  "deal_count": 141,
+  "deal_count": 142,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 108,
-      "seconds": 2.96
+      "count_raw": 109,
+      "seconds": 3.17
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 4,
-      "seconds": 1.46
+      "seconds": 2.94
     },
     "elko": {
       "ok": false,
@@ -26,11 +26,11 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.33
+      "seconds": 1.26
     },
     "filtered": {
-      "before": 152,
-      "after": 141,
+      "before": 153,
+      "after": 142,
       "dropped": 11
     }
   },
@@ -88,6 +88,19 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
+      "id": "hopkaup:16432",
+      "source": "hopkaup",
+      "title": "Domo Spot Cleaner djúphreinsivél",
+      "price_isk": 9950,
+      "old_price_isk": 14950,
+      "discount_pct": 33,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:16"
+    },
+    {
       "id": "hopkaup:16433",
       "source": "hopkaup",
       "title": "Domo Fleece hitateppi",
@@ -114,17 +127,17 @@
       "listed_at": "2026-12-11T11:01:20"
     },
     {
-      "id": "hopkaup:16432",
+      "id": "hopkaup:16428",
       "source": "hopkaup",
-      "title": "Domo Spot Cleaner djúphreinsivél",
-      "price_isk": 9950,
-      "old_price_isk": 14950,
-      "discount_pct": 33,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
+      "title": "Handmáluð brún keramikskál með doppum",
+      "price_isk": 1645,
+      "old_price_isk": 3290,
+      "discount_pct": 50,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
       "expires": null,
-      "listed_at": "2026-12-11T11:01:16"
+      "listed_at": "2026-12-10T14:39:16"
     },
     {
       "id": "hopkaup:16427",
@@ -138,19 +151,6 @@
       "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:14"
-    },
-    {
-      "id": "hopkaup:16428",
-      "source": "hopkaup",
-      "title": "Handmáluð brún keramikskál með doppum",
-      "price_isk": 1645,
-      "old_price_isk": 3290,
-      "discount_pct": 50,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:16"
     },
     {
       "id": "hopkaup:16425",
@@ -255,6 +255,19 @@
       "url": "https://www.hopkaup.is/heilsaogutlit_surefniandlits_jol2026",
       "expires": null,
       "listed_at": "2026-12-07T18:54:40"
+    },
+    {
+      "id": "hopkaup:16418",
+      "source": "hopkaup",
+      "title": "Píla, shuffle eða karókí á Oche",
+      "price_isk": 5780,
+      "old_price_isk": 11560,
+      "discount_pct": 50,
+      "category": "Oche",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16418/main/black-friday-og-cyber-monday-tilbod-pila-i-85-minutur-fyrir-allt-ad-8-manns-a1795616022.jpg",
+      "url": "https://www.hopkaup.is/oche_pila_shuffle_karoki_jol26",
+      "expires": null,
+      "listed_at": "2026-12-07T14:44:33"
     },
     {
       "id": "hopkaup:16416",
@@ -543,19 +556,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16333",
-      "source": "hopkaup",
-      "title": "Ostborgari hjá XO",
-      "price_isk": 1679,
-      "old_price_isk": 2899,
-      "discount_pct": 42,
-      "category": "XO",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
-      "url": "https://www.hopkaup.is/XO_ostborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:57:57"
-    },
-    {
       "id": "hopkaup:16334",
       "source": "hopkaup",
       "title": "Kjúklingaborgari hjá Top Wings",
@@ -567,6 +567,19 @@
       "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:58:07"
+    },
+    {
+      "id": "hopkaup:16333",
+      "source": "hopkaup",
+      "title": "Ostborgari hjá XO",
+      "price_isk": 1679,
+      "old_price_isk": 2899,
+      "discount_pct": 42,
+      "category": "XO",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
+      "url": "https://www.hopkaup.is/XO_ostborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:57:57"
     },
     {
       "id": "hopkaup:16330",
@@ -712,19 +725,6 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
-      "id": "hopkaup:16270",
-      "source": "hopkaup",
-      "title": "Tannhvíttun",
-      "price_isk": 9950,
-      "old_price_isk": 19900,
-      "discount_pct": 50,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16269",
       "source": "hopkaup",
       "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
@@ -734,6 +734,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16269/main/avaxtasyrumedferd-hja-heilsu-utlit1705405141.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_avaxtasyrumedferd_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16270",
+      "source": "hopkaup",
+      "title": "Tannhvíttun",
+      "price_isk": 9950,
+      "old_price_isk": 19900,
+      "discount_pct": 50,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
