@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T08:11:18Z",
+  "generated_at": "2026-12-16T20:28:19Z",
   "timezone": "UTC",
-  "deal_count": 142,
+  "deal_count": 151,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 109,
-      "seconds": 2.85
+      "count_raw": 118,
+      "seconds": 3.75
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 4,
-      "seconds": 1.48
+      "seconds": 2.14
     },
     "elko": {
       "ok": false,
@@ -26,11 +26,11 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.39
+      "seconds": 1.83
     },
     "filtered": {
-      "before": 153,
-      "after": 142,
+      "before": 162,
+      "after": 151,
       "dropped": 11
     }
   },
@@ -62,17 +62,134 @@
       "listed_at": null
     },
     {
-      "id": "hopkaup:16267",
+      "id": "hopkaup:16218",
       "source": "hopkaup",
-      "title": "Smassborgari, franskar og chili cheese toppar",
-      "price_isk": 1500,
-      "old_price_isk": 2650,
-      "discount_pct": 43,
-      "category": "Plan B Smassburger",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16267/main/ostborgari-franskar-og-2-chili-cheese-toppar-a-adeins-1-500-kr-a-plan-b1794337111.jpg",
-      "url": "https://www.hopkaup.is/planb_ostborgari_jol26",
+      "title": "Spilatími hjá NLG",
+      "price_isk": 756,
+      "old_price_isk": 1890,
+      "discount_pct": 60,
+      "category": "Next Level Gaming",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16218/main/1-spilatimi-i-pc-playstation-eda-nintendo-tolvu-hja-next-level-gaming-i1762419802.jpg",
+      "url": "https://www.hopkaup.is/nlg_spilatimi_haust26",
       "expires": null,
       "listed_at": null
+    },
+    {
+      "id": "hopkaup:16450",
+      "source": "hopkaup",
+      "title": "Ísafjörður Inn: 2 nætur fyrir tvo með morgunverði",
+      "price_isk": 17490,
+      "old_price_isk": 28990,
+      "discount_pct": 40,
+      "category": "Ourhotels – Ísafjörður Inn",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16450/main/isafjordur-inn-a-isafirdi-tvaer-naetur-fyrir-tvo-med-morgunverdi-og-velkomudrykk1797420298.jpg",
+      "url": "https://www.hopkaup.is/ourhotels_isafjordur_inn_2naetur_jol26",
+      "expires": null,
+      "listed_at": "2026-12-16T11:24:02"
+    },
+    {
+      "id": "hopkaup:16449",
+      "source": "hopkaup",
+      "title": "Stykkishólmur Inn: 2 nætur fyrir tvo með morgunverði",
+      "price_isk": 25990,
+      "old_price_isk": 42990,
+      "discount_pct": 40,
+      "category": "Ourhotels – Stykkishólmur Inn",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16449/main/stykkisholmur-inn-i-stykkisholmi-tvaer-naetur-fyrir-tvo-med-morgunverdi-og1797420292.jpg",
+      "url": "https://www.hopkaup.is/ourhotels_stykkisholmur_inn_2naetur_jol26",
+      "expires": null,
+      "listed_at": "2026-12-16T11:23:15"
+    },
+    {
+      "id": "hopkaup:16448",
+      "source": "hopkaup",
+      "title": "Innrautt saunateppi frá Icelandic Wellness með sérsniðnu handklæði",
+      "price_isk": 59900,
+      "old_price_isk": 82900,
+      "discount_pct": 28,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16448/main/njottu-saunahlyju-heima-saunateppid-er-i-laginu-eins-og-poki-sem-umlykur1797413135.jpg",
+      "url": "https://www.hopkaup.is/innrauttteppi_jol2026",
+      "expires": null,
+      "listed_at": "2026-12-16T09:24:11"
+    },
+    {
+      "id": "hopkaup:16447",
+      "source": "hopkaup",
+      "title": "Icelandic Wellness Gua Sha nuddsteinn fyrir líkamann",
+      "price_isk": 8900,
+      "old_price_isk": 12900,
+      "discount_pct": 31,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16447/main/handunninn-ur-bian-steini-og-aetladur-i-lett-nudd-a-staerri-svaedum-likamans-svo1797412936.jpg",
+      "url": "https://www.hopkaup.is/guashanuddsteinn_jol2026",
+      "expires": null,
+      "listed_at": "2026-12-16T09:21:30"
+    },
+    {
+      "id": "hopkaup:16446",
+      "source": "hopkaup",
+      "title": "Lava LED 4D ljósagríma fyrir andlit og háls",
+      "price_isk": 54900,
+      "old_price_isk": 79900,
+      "discount_pct": 31,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16446/main/lava-led-4d-fra-icelandic-wellness-er-tveggja-hluta-sett-fyrir-hudrutinuna-heima1797412756.jpg",
+      "url": "https://www.hopkaup.is/lavagrima_jol2026",
+      "expires": null,
+      "listed_at": "2026-12-16T09:18:16"
+    },
+    {
+      "id": "hopkaup:16445",
+      "source": "hopkaup",
+      "title": "Icelandic Wellness rauðljósasproti fyrir andlit og háls",
+      "price_isk": 10900,
+      "old_price_isk": 15900,
+      "discount_pct": 31,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16445/main/baettu-hlyju-og-lettu-nuddi-vid-hudrutinuna1797412244.jpg",
+      "url": "https://www.hopkaup.is/sproti_jol2026",
+      "expires": null,
+      "listed_at": "2026-12-16T09:09:50"
+    },
+    {
+      "id": "hopkaup:16444",
+      "source": "hopkaup",
+      "title": "Icelandic Wellness nuddbyssa með hita og kælingu",
+      "price_isk": 15900,
+      "old_price_isk": 22900,
+      "discount_pct": 31,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16444/main/gott-nudd-eftir-aefingu-eda-langan-dag-nuddbyssan-fra-icelandic-wellness-er-med1797412016.jpg",
+      "url": "https://www.hopkaup.is/nuddbyssa_jol2026",
+      "expires": null,
+      "listed_at": "2026-12-16T09:05:37"
+    },
+    {
+      "id": "hopkaup:16443",
+      "source": "hopkaup",
+      "title": "Glacier Cryo LED-andlitsgríma með kælipúða",
+      "price_isk": 44990,
+      "old_price_isk": 63900,
+      "discount_pct": 30,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16443/main/thradlaus-led-andlitsgrima-fra-icelandic-wellness-med-fjorum-ljosbylgjulengdum1797411295.jpg",
+      "url": "https://www.hopkaup.is/andlitsgrima_jol2026",
+      "expires": null,
+      "listed_at": "2026-12-16T08:48:20"
+    },
+    {
+      "id": "hopkaup:16442",
+      "source": "hopkaup",
+      "title": "Láttu tónlistardrauminn rætast: einkatími að eigin vali",
+      "price_isk": 17700,
+      "old_price_isk": 18700,
+      "discount_pct": 5,
+      "category": "Tónlistarkennsla.is",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16442/main/gefdu-tonlist-i-jolagjof-60-minutna-einkatimi-hja-tonlistarkennsla-is-a-adeins1797352865.jpg",
+      "url": "https://www.hopkaup.is/tonlistarkennsla_einkatimi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-16T00:00:00"
     },
     {
       "id": "hopkaup:16435",
@@ -127,19 +244,6 @@
       "listed_at": "2026-12-11T11:01:20"
     },
     {
-      "id": "hopkaup:16427",
-      "source": "hopkaup",
-      "title": "Bólstruð hliðartaska – svört eða græn",
-      "price_isk": 2895,
-      "old_price_isk": 5790,
-      "discount_pct": 50,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16427/main/jolatilbod-bolstrud-hlidartaska-svort-eda-graen-a-50-afslaetti-hja-ninitakk1796913750.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:14"
-    },
-    {
       "id": "hopkaup:16428",
       "source": "hopkaup",
       "title": "Handmáluð brún keramikskál með doppum",
@@ -151,6 +255,19 @@
       "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:16"
+    },
+    {
+      "id": "hopkaup:16427",
+      "source": "hopkaup",
+      "title": "Bólstruð hliðartaska – svört eða græn",
+      "price_isk": 2895,
+      "old_price_isk": 5790,
+      "discount_pct": 50,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16427/main/jolatilbod-bolstrud-hlidartaska-svort-eda-graen-a-50-afslaetti-hja-ninitakk1796913750.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:14"
     },
     {
       "id": "hopkaup:16425",
@@ -556,19 +673,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16333",
-      "source": "hopkaup",
-      "title": "Ostborgari hjá XO",
-      "price_isk": 1679,
-      "old_price_isk": 2899,
-      "discount_pct": 42,
-      "category": "XO",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
-      "url": "https://www.hopkaup.is/XO_ostborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:57:57"
-    },
-    {
       "id": "hopkaup:16334",
       "source": "hopkaup",
       "title": "Kjúklingaborgari hjá Top Wings",
@@ -580,6 +684,19 @@
       "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:58:07"
+    },
+    {
+      "id": "hopkaup:16333",
+      "source": "hopkaup",
+      "title": "Ostborgari hjá XO",
+      "price_isk": 1679,
+      "old_price_isk": 2899,
+      "discount_pct": 42,
+      "category": "XO",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
+      "url": "https://www.hopkaup.is/XO_ostborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:57:57"
     },
     {
       "id": "hopkaup:16330",
@@ -725,19 +842,6 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
-      "id": "hopkaup:16270",
-      "source": "hopkaup",
-      "title": "Tannhvíttun",
-      "price_isk": 9950,
-      "old_price_isk": 19900,
-      "discount_pct": 50,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16269",
       "source": "hopkaup",
       "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
@@ -751,6 +855,19 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
+      "id": "hopkaup:16270",
+      "source": "hopkaup",
+      "title": "Tannhvíttun",
+      "price_isk": 9950,
+      "old_price_isk": 19900,
+      "discount_pct": 50,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
       "id": "hopkaup:16268",
       "source": "hopkaup",
       "title": "Húðþétting",
@@ -760,6 +877,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16268/main/hudthetting-med-val-a-c-vitamini-huyaluronic-syru-glycolic-syru-eda-retinoli1738772479.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_hudthetting_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16267",
+      "source": "hopkaup",
+      "title": "Smassborgari, franskar og chili cheese toppar",
+      "price_isk": 1500,
+      "old_price_isk": 2650,
+      "discount_pct": 43,
+      "category": "Plan B Smassburger",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16267/main/ostborgari-franskar-og-2-chili-cheese-toppar-a-adeins-1-500-kr-a-plan-b1794337111.jpg",
+      "url": "https://www.hopkaup.is/planb_ostborgari_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
@@ -1074,19 +1204,6 @@
       "url": "https://www.hopkaup.is/litmynd_myndataka_jol26",
       "expires": null,
       "listed_at": "2026-10-07T00:00:00"
-    },
-    {
-      "id": "hopkaup:16218",
-      "source": "hopkaup",
-      "title": "Spilatími hjá NLG",
-      "price_isk": 756,
-      "old_price_isk": 1890,
-      "discount_pct": 60,
-      "category": "Next Level Gaming",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16218/main/1-spilatimi-i-pc-playstation-eda-nintendo-tolvu-hja-next-level-gaming-i1762419802.jpg",
-      "url": "https://www.hopkaup.is/nlg_spilatimi_haust26",
-      "expires": null,
-      "listed_at": "2026-10-01T00:00:00"
     },
     {
       "id": "hopkaup:16211",
@@ -1466,6 +1583,19 @@
       "listed_at": null
     },
     {
+      "id": "perks:t-e10",
+      "source": "perks",
+      "title": "Matarkjallarinn — 2 fyrir 1 af hádegisseðli",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-e10",
+      "expires": "Gildir þriðjudaga til fimmtudaga, kl. 12–14 Einnota",
+      "listed_at": null
+    },
+    {
       "id": "perks:t-e11",
       "source": "perks",
       "title": "Rauða Húsið — 25% af heildarreikningi",
@@ -1635,6 +1765,19 @@
       "listed_at": null
     },
     {
+      "id": "perks:t-f20",
+      "source": "perks",
+      "title": "Matarkjallarinn — 20% af heildarreikningi",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 20,
+      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f20",
+      "expires": "Gildir þriðjudaga til fimmtudaga Fjölnota",
+      "listed_at": null
+    },
+    {
       "id": "perks:t-f21",
       "source": "perks",
       "title": "Olifa La Madre Pizza — 15% af heildarreikningi",
@@ -1687,6 +1830,19 @@
       "listed_at": null
     },
     {
+      "id": "perks:t-f29",
+      "source": "perks",
+      "title": "Sumac Grill — 30% af sjö rétta matseðli Sumac",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 30,
+      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f29",
+      "expires": "Gildir þriðjudaga og miðvikudaga Fjölnota",
+      "listed_at": null
+    },
+    {
       "id": "perks:t-f35",
       "source": "perks",
       "title": "Uppi bar – tilraunaeldhús — 20% af mat og 10% af drykkjum",
@@ -1726,6 +1882,19 @@
       "listed_at": null
     },
     {
+      "id": "perks:t-f41",
+      "source": "perks",
+      "title": "Indian Food Box — 2 fyrir 1 þegar þú pantar Korma kjúkling til að taka með",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Arion Einkaklúbburinn · 200 Kópavogur og 112 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f41",
+      "expires": "Gildir þriðjudaga til sunnudaga, kl. 17–19 Fjölnota",
+      "listed_at": null
+    },
+    {
       "id": "perks:t-f42",
       "source": "perks",
       "title": "Sydhavn — 20% af heildarreikningi",
@@ -1749,6 +1918,19 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-b02",
       "expires": "Gildir mánudaga til föstudaga, kl. 13–20 Fjölnota",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-f45",
+      "source": "perks",
+      "title": "Olifa La Madre Pizza — 2 fyrir 1 af pizzum í hádeginu",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Arion Einkaklúbburinn · 108 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f45",
+      "expires": "Gildir þriðjudaga til fimmtudaga, kl. 11:30–14:30 Fjölnota",
       "listed_at": null
     },
     {
@@ -1814,71 +1996,6 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-n009",
       "expires": "Gildir alla daga, kl. 22:30–00:30",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n010",
-      "source": "perks",
-      "title": "Buongiorno — 2 fyrir 1: Margherita, Milano og Volcano pizzum",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 262 Reykjanesbær",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n010",
-      "expires": "Gildir á mánudögum, kl. 14–16",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n012",
-      "source": "perks",
-      "title": "Lebowski bar — 2 fyrir 1: Allir hamborgarar",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n012",
-      "expires": "Gildir sunnudaga til föstudaga, kl. 11–18",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n013",
-      "source": "perks",
-      "title": "Umami Sushi + Bar — 2 fyrir 1: Hádegi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n013",
-      "expires": "Gildir mánudaga til miðvikudaga, kl. 11:30–15",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n016",
-      "source": "perks",
-      "title": "Hard Rock Cafe Reykjavík — 2 fyrir 1: Allir aðalréttir",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n016",
-      "expires": "Gildir mánudaga til miðvikudaga, kl. 15–18",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n017",
-      "source": "perks",
-      "title": "Indian Spice Hafnartorg — 2 fyrir 1: Thule lite á krana",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n017",
-      "expires": "Gildir alla daga, kl. 12–17",
       "listed_at": null
     }
   ]
