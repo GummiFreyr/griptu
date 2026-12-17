@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T11:58:07Z",
+  "generated_at": "2026-12-17T17:33:24Z",
   "timezone": "UTC",
-  "deal_count": 220,
+  "deal_count": 224,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 118,
-      "seconds": 3.06
+      "count_raw": 122,
+      "seconds": 3.14
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.69
+      "seconds": 3.18
     },
     "elko": {
       "ok": false,
@@ -26,11 +26,11 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.33
+      "seconds": 1.18
     },
     "filtered": {
-      "before": 236,
-      "after": 220,
+      "before": 240,
+      "after": 224,
       "dropped": 16
     }
   },
@@ -73,6 +73,58 @@
       "url": "https://www.hopkaup.is/planb_ostborgari_jol26",
       "expires": null,
       "listed_at": null
+    },
+    {
+      "id": "hopkaup:16455",
+      "source": "hopkaup",
+      "title": "Daewoo verkfærasett, 96 stk.",
+      "price_isk": 9982,
+      "old_price_isk": 14260,
+      "discount_pct": 30,
+      "category": "Vélar og verkfæri",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16455/main/jolatilbod-daewoo-verkfaerasett-96-stk-a-35-afslaetti-hja-velum-og-verkfaerum1797496407.jpg",
+      "url": "https://www.hopkaup.is/velarogverkfaeri_daewoo_verkfaerasett_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T08:32:38"
+    },
+    {
+      "id": "hopkaup:16454",
+      "source": "hopkaup",
+      "title": "Daewoo topplyklasett, 46 stk.",
+      "price_isk": 3472,
+      "old_price_isk": 4960,
+      "discount_pct": 30,
+      "category": "Vélar og verkfæri",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16454/main/jolatilbod-daewoo-topplyklasett-46-stk-a-35-afslaetti-hja-velum-og-verkfaerum1797496405.jpg",
+      "url": "https://www.hopkaup.is/velarogverkfaeri_daewoo_topplyklasett_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T08:32:22"
+    },
+    {
+      "id": "hopkaup:16453",
+      "source": "hopkaup",
+      "title": "Daewoo borvél",
+      "price_isk": 11458,
+      "old_price_isk": 16368,
+      "discount_pct": 30,
+      "category": "Vélar og verkfæri",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16453/main/jolatilbod-daewoo-borvel-a-35-afslaetti-hja-velum-og-verkfaerum1797496403.jpg",
+      "url": "https://www.hopkaup.is/velarogverkfaeri_daewoo_borvel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T08:32:08"
+    },
+    {
+      "id": "hopkaup:16452",
+      "source": "hopkaup",
+      "title": "Daewoo borvél með höggi",
+      "price_isk": 16058,
+      "old_price_isk": 22940,
+      "discount_pct": 30,
+      "category": "Vélar og verkfæri",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16452/main/jolatilbod-daewoo-borvel-med-hoggi-a-35-afslaetti-hja-velum-og-verkfaerum1797496400.jpg",
+      "url": "https://www.hopkaup.is/velarogverkfaeri_daewoo_borvel_hogg_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T08:31:35"
     },
     {
       "id": "hopkaup:16450",
@@ -2441,19 +2493,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-e05",
-      "source": "perks",
-      "title": "Hereford, Steikhús — 2 fyrir 1 af matseðli",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-e05",
-      "expires": "Gildir mánudaga til miðvikudaga, opið 17–23:30 Einnota",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-e06",
       "source": "perks",
       "title": "Hver Restaurant — 2 fyrir 1 af matseðli",
@@ -2571,19 +2610,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-f06",
-      "source": "perks",
-      "title": "Fiskmarkaðurinn — 20% af heildarreikningi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 20,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f06",
-      "expires": "Gildir sunnudaga til miðvikudaga Fjölnota",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-f07",
       "source": "perks",
       "title": "Gamla Reykjavík — 2 fyrir 1 af matseðli",
@@ -2610,29 +2636,16 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-f15",
-      "source": "perks",
-      "title": "Kol veitingahús — 2 fyrir 1 af aðalréttum í hádeginu",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f15",
-      "expires": "Gildir mánudaga til miðvikudaga, kl. 11:30–14:30 Fjölnota",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-f16",
       "source": "perks",
       "title": "Krúska — 10% afsláttur",
       "price_isk": null,
       "old_price_isk": null,
       "discount_pct": 10,
-      "category": "Arion NLFÍ · 108 Reykjavík",
+      "category": "Arion Einkaklúbburinn · 108 Reykjavík",
       "image": null,
       "url": "https://perks.is/tilbod/#t-f16",
-      "expires": "Arion: Gildir mánudaga til laugardaga",
+      "expires": "Gildir mánudaga til laugardaga Fjölnota",
       "listed_at": null
     },
     {
@@ -2688,6 +2701,19 @@
       "listed_at": null
     },
     {
+      "id": "perks:t-f22",
+      "source": "perks",
+      "title": "OTO veitingahús — 25% af samsettum seðlum, Kaiseki og Miyabi",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 25,
+      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f22",
+      "expires": "Gildir miðvikudaga og fimmtudaga Fjölnota",
+      "listed_at": null
+    },
+    {
       "id": "perks:t-f23",
       "source": "perks",
       "title": "Rauða Húsið — 10% af heildarreikningi",
@@ -2724,19 +2750,6 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-f25",
       "expires": "Gildir alla daga Fjölnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-f29",
-      "source": "perks",
-      "title": "Sumac Grill — 30% af sjö rétta matseðli Sumac",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 30,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f29",
-      "expires": "Gildir þriðjudaga og miðvikudaga Fjölnota",
       "listed_at": null
     },
     {
@@ -2792,19 +2805,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-f42",
-      "source": "perks",
-      "title": "Sydhavn — 20% af heildarreikningi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 20,
-      "category": "Arion Einkaklúbburinn · Staðsetning ekki skráð",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f42",
-      "expires": "Gildir sunnudaga til miðvikudaga, Frá opnun til lokunar Fjölnota",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-b02",
       "source": "perks",
       "title": "Indian Food Box — 2 fyrir 1 þegar þú pantar Tikka Masala kjúkling og borðar á staðnum",
@@ -2844,19 +2844,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-n004",
-      "source": "perks",
-      "title": "Kringlukráin — 2 fyrir 1: Pizzur",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 103 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n004",
-      "expires": "Gildir mánudaga og þriðjudaga, kl. 11:30–21",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-n007",
       "source": "perks",
       "title": "Nordic Amber — 2 fyrir 1: 5 skipta rollershaper kort",
@@ -2893,6 +2880,71 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-n009",
       "expires": "Gildir alla daga, kl. 22:30–00:30",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n012",
+      "source": "perks",
+      "title": "Lebowski bar — 2 fyrir 1: Allir hamborgarar",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n012",
+      "expires": "Gildir sunnudaga til föstudaga, kl. 11–18",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n017",
+      "source": "perks",
+      "title": "Indian Spice Hafnartorg — 2 fyrir 1: Thule lite á krana",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n017",
+      "expires": "Gildir alla daga, kl. 12–17",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n020",
+      "source": "perks",
+      "title": "Old Iceland restaurant — 2 fyrir 1: Fiskréttir af matseðli",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n020",
+      "expires": "Gildir alla daga, kl. 11:30–15",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n021",
+      "source": "perks",
+      "title": "Ísey Skyr Bar — 2 fyrir 1: Stór skál af matseðli",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n021",
+      "expires": "Gildir alla daga, kl. 14–17",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n022",
+      "source": "perks",
+      "title": "Fiskfélagið — 2 fyrir 1: Allur matseðillinn",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n022",
+      "expires": "Gildir alla daga, kl. 17–18",
       "listed_at": null
     }
   ]
