@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T17:33:24Z",
+  "generated_at": "2026-12-17T21:33:33Z",
   "timezone": "UTC",
   "deal_count": 224,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 122,
-      "seconds": 3.14
+      "seconds": 2.99
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 3.18
+      "seconds": 1.44
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.18
+      "seconds": 1.28
     },
     "filtered": {
       "before": 240,
@@ -62,15 +62,15 @@
       "listed_at": null
     },
     {
-      "id": "hopkaup:16267",
+      "id": "hopkaup:16218",
       "source": "hopkaup",
-      "title": "Smassborgari, franskar og chili cheese toppar",
-      "price_isk": 1500,
-      "old_price_isk": 2650,
-      "discount_pct": 43,
-      "category": "Plan B Smassburger",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16267/main/ostborgari-franskar-og-2-chili-cheese-toppar-a-adeins-1-500-kr-a-plan-b1794337111.jpg",
-      "url": "https://www.hopkaup.is/planb_ostborgari_jol26",
+      "title": "Spilatími hjá NLG",
+      "price_isk": 756,
+      "old_price_isk": 1890,
+      "discount_pct": 60,
+      "category": "Next Level Gaming",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16218/main/1-spilatimi-i-pc-playstation-eda-nintendo-tolvu-hja-next-level-gaming-i1762419802.jpg",
+      "url": "https://www.hopkaup.is/nlg_spilatimi_haust26",
       "expires": null,
       "listed_at": null
     },
@@ -894,19 +894,6 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
-      "id": "hopkaup:16270",
-      "source": "hopkaup",
-      "title": "Tannhvíttun",
-      "price_isk": 9950,
-      "old_price_isk": 19900,
-      "discount_pct": 50,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16269",
       "source": "hopkaup",
       "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
@@ -920,6 +907,19 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
+      "id": "hopkaup:16270",
+      "source": "hopkaup",
+      "title": "Tannhvíttun",
+      "price_isk": 9950,
+      "old_price_isk": 19900,
+      "discount_pct": 50,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
       "id": "hopkaup:16268",
       "source": "hopkaup",
       "title": "Húðþétting",
@@ -929,6 +929,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16268/main/hudthetting-med-val-a-c-vitamini-huyaluronic-syru-glycolic-syru-eda-retinoli1738772479.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_hudthetting_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16267",
+      "source": "hopkaup",
+      "title": "Smassborgari, franskar og chili cheese toppar",
+      "price_isk": 1500,
+      "old_price_isk": 2650,
+      "discount_pct": 43,
+      "category": "Plan B Smassburger",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16267/main/ostborgari-franskar-og-2-chili-cheese-toppar-a-adeins-1-500-kr-a-plan-b1794337111.jpg",
+      "url": "https://www.hopkaup.is/planb_ostborgari_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
@@ -1243,19 +1256,6 @@
       "url": "https://www.hopkaup.is/litmynd_myndataka_jol26",
       "expires": null,
       "listed_at": "2026-10-07T00:00:00"
-    },
-    {
-      "id": "hopkaup:16218",
-      "source": "hopkaup",
-      "title": "Spilatími hjá NLG",
-      "price_isk": 756,
-      "old_price_isk": 1890,
-      "discount_pct": 60,
-      "category": "Next Level Gaming",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16218/main/1-spilatimi-i-pc-playstation-eda-nintendo-tolvu-hja-next-level-gaming-i1762419802.jpg",
-      "url": "https://www.hopkaup.is/nlg_spilatimi_haust26",
-      "expires": null,
-      "listed_at": "2026-10-01T00:00:00"
     },
     {
       "id": "hopkaup:16211",
