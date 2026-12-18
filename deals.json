@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T11:40:19Z",
+  "generated_at": "2026-12-18T16:58:06Z",
   "timezone": "UTC",
-  "deal_count": 224,
+  "deal_count": 230,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 122,
-      "seconds": 3.1
+      "count_raw": 128,
+      "seconds": 2.68
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.49
+      "seconds": 1.62
     },
     "elko": {
       "ok": false,
@@ -26,11 +26,11 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.26
+      "seconds": 1.59
     },
     "filtered": {
-      "before": 240,
-      "after": 224,
+      "before": 246,
+      "after": 230,
       "dropped": 16
     }
   },
@@ -73,6 +73,58 @@
       "url": "https://www.hopkaup.is/nlg_spilatimi_haust26",
       "expires": null,
       "listed_at": null
+    },
+    {
+      "id": "hopkaup:16459",
+      "source": "hopkaup",
+      "title": "Tveir regnpokar 10 l frá Hrím",
+      "price_isk": 6990,
+      "old_price_isk": 13980,
+      "discount_pct": 50,
+      "category": "Hrím",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16459/main/black-friday-og-cyber-monday-tilbod-regnpoki-fra-hrim-vatnsheldur-10-litra-poki1795078709.jpg",
+      "url": "https://www.hopkaup.is/hrim_regnpokar_tveir_jol26",
+      "expires": null,
+      "listed_at": "2026-12-18T08:19:56"
+    },
+    {
+      "id": "hopkaup:16456",
+      "source": "hopkaup",
+      "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
+      "price_isk": 10740,
+      "old_price_isk": 17900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16456/main/jolatilbod-japanskur-lakkadur-skartgripakassi-gullkimono-a-40-afslaetti-hja1797498308.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:03:30"
+    },
+    {
+      "id": "hopkaup:16457",
+      "source": "hopkaup",
+      "title": "Snowfall Akoya-perlueyrnalokkar",
+      "price_isk": 11340,
+      "old_price_isk": 18900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16457/main/jolatilbod-snowfall-eyrnalokkar-med-akoya-perlum-a-40-afslaetti-hja-ninitakk1797498318.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_snowfall_perlueyrnalokkar_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:03:44"
+    },
+    {
+      "id": "hopkaup:16458",
+      "source": "hopkaup",
+      "title": "Daffodil hangandi eyrnalokkar",
+      "price_isk": 2094,
+      "old_price_isk": 3490,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16458/main/jolatilbod-daffodil-hangandi-eyrnalokkar-a-40-afslaetti-hja-ninitakk1797498331.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:04:07"
     },
     {
       "id": "hopkaup:16455",
@@ -125,6 +177,19 @@
       "url": "https://www.hopkaup.is/velarogverkfaeri_daewoo_borvel_hogg_jol26",
       "expires": null,
       "listed_at": "2026-12-17T08:31:35"
+    },
+    {
+      "id": "hopkaup:16451",
+      "source": "hopkaup",
+      "title": "Rafmagnsrakvél fyrir andlit og líkama",
+      "price_isk": 6190,
+      "old_price_isk": 8900,
+      "discount_pct": 30,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16451/main/ein-rakvel-tveir-rakhausar1797462909.jpg",
+      "url": "https://www.hopkaup.is/rakvel_jol2026",
+      "expires": null,
+      "listed_at": "2026-12-16T23:14:09"
     },
     {
       "id": "hopkaup:16450",
@@ -242,6 +307,19 @@
       "url": "https://www.hopkaup.is/tonlistarkennsla_einkatimi_jol26",
       "expires": null,
       "listed_at": "2026-12-16T00:00:00"
+    },
+    {
+      "id": "hopkaup:16439",
+      "source": "hopkaup",
+      "title": "Augnhára jólabox með lími",
+      "price_isk": 2994,
+      "old_price_isk": 4990,
+      "discount_pct": 40,
+      "category": "EliteBeautyLashes",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16439/main/augnhara-jolabox-fra-elitebeautylashes-augnharabutar-eda-thrju-sett-af-heilum1797328535.jpg",
+      "url": "https://www.hopkaup.is/elitebeautylashes_jolabox_jol26",
+      "expires": null,
+      "listed_at": "2026-12-15T00:00:00"
     },
     {
       "id": "hopkaup:16435",
