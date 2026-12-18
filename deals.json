@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T02:51:40Z",
+  "generated_at": "2026-12-18T11:40:19Z",
   "timezone": "UTC",
   "deal_count": 224,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 122,
-      "seconds": 2.63
+      "seconds": 3.1
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.34
+      "seconds": 1.49
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.36
+      "seconds": 1.26
     },
     "filtered": {
       "before": 240,
@@ -257,19 +257,6 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
-      "id": "hopkaup:16433",
-      "source": "hopkaup",
-      "title": "Domo Fleece hitateppi",
-      "price_isk": 7770,
-      "old_price_isk": 12950,
-      "discount_pct": 40,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16433/main/black-friday-og-cyber-monday-tilbod-domo-fleece-hitateppi-a-40-afslaetti-hja1795594869.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_hitateppi_jol26",
-      "expires": null,
-      "listed_at": "2026-12-11T11:01:18"
-    },
-    {
       "id": "hopkaup:16434",
       "source": "hopkaup",
       "title": "Domo ClearIce klakavél",
@@ -294,6 +281,19 @@
       "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
       "expires": null,
       "listed_at": "2026-12-11T11:01:16"
+    },
+    {
+      "id": "hopkaup:16433",
+      "source": "hopkaup",
+      "title": "Domo Fleece hitateppi",
+      "price_isk": 7770,
+      "old_price_isk": 12950,
+      "discount_pct": 40,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16433/main/black-friday-og-cyber-monday-tilbod-domo-fleece-hitateppi-a-40-afslaetti-hja1795594869.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_hitateppi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:18"
     },
     {
       "id": "hopkaup:16427",
@@ -322,19 +322,6 @@
       "listed_at": "2026-12-10T14:39:16"
     },
     {
-      "id": "hopkaup:16426",
-      "source": "hopkaup",
-      "title": "Minoyaki keramikbollar – sett með 5 bollum, Evening Breeze",
-      "price_isk": 8940,
-      "old_price_isk": 14900,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16426/main/jolatilbod-japanskir-minoyaki-keramikbollar-sett-med-5-bollum-evening-breeze-a1796913738.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_minoyaki_5_bolla_sett_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:12"
-    },
-    {
       "id": "hopkaup:16425",
       "source": "hopkaup",
       "title": "Handgerð bambusbroska – hefðbundið kínverskt handverk",
@@ -346,6 +333,19 @@
       "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:11"
+    },
+    {
+      "id": "hopkaup:16426",
+      "source": "hopkaup",
+      "title": "Minoyaki keramikbollar – sett með 5 bollum, Evening Breeze",
+      "price_isk": 8940,
+      "old_price_isk": 14900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16426/main/jolatilbod-japanskir-minoyaki-keramikbollar-sett-med-5-bollum-evening-breeze-a1796913738.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_minoyaki_5_bolla_sett_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:12"
     },
     {
       "id": "hopkaup:16424",
@@ -374,19 +374,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16421",
-      "source": "hopkaup",
-      "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
-      "price_isk": 38850,
-      "old_price_isk": 55500,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16421/main/saelkeranott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819906.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:11:34"
-    },
-    {
       "id": "hopkaup:16422",
       "source": "hopkaup",
       "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
@@ -398,6 +385,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:16:20"
+    },
+    {
+      "id": "hopkaup:16421",
+      "source": "hopkaup",
+      "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
+      "price_isk": 38850,
+      "old_price_isk": 55500,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16421/main/saelkeranott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819906.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:11:34"
     },
     {
       "id": "hopkaup:16420",
@@ -504,19 +504,6 @@
       "listed_at": "2026-12-01T00:00:00"
     },
     {
-      "id": "hopkaup:16409",
-      "source": "hopkaup",
-      "title": "5 mini scrunchies frá Woop Woop",
-      "price_isk": 3500,
-      "old_price_isk": 5450,
-      "discount_pct": 36,
-      "category": "Woop Woop",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/jolagjof-5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1796050685.jpg",
-      "url": "https://www.hopkaup.is/woopwoop_mini_scrunchies_jol26",
-      "expires": null,
-      "listed_at": "2026-12-01T00:00:00"
-    },
-    {
       "id": "hopkaup:16410",
       "source": "hopkaup",
       "title": "5 medium scrunchies frá Woop Woop",
@@ -526,6 +513,19 @@
       "category": "Woop Woop",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/jolagjof-5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1796050691.jpg",
       "url": "https://www.hopkaup.is/woopwoop_medium_scrunchies_jol26",
+      "expires": null,
+      "listed_at": "2026-12-01T00:00:00"
+    },
+    {
+      "id": "hopkaup:16409",
+      "source": "hopkaup",
+      "title": "5 mini scrunchies frá Woop Woop",
+      "price_isk": 3500,
+      "old_price_isk": 5450,
+      "discount_pct": 36,
+      "category": "Woop Woop",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/jolagjof-5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1796050685.jpg",
+      "url": "https://www.hopkaup.is/woopwoop_mini_scrunchies_jol26",
       "expires": null,
       "listed_at": "2026-12-01T00:00:00"
     },
@@ -868,19 +868,6 @@
       "listed_at": "2026-10-24T00:00:00"
     },
     {
-      "id": "hopkaup:16272",
-      "source": "hopkaup",
-      "title": "Infrared verndarhjúpur",
-      "price_isk": 4690,
-      "old_price_isk": 6700,
-      "discount_pct": 30,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16271",
       "source": "hopkaup",
       "title": "3x30 min Sogæðameðferð fyrir fótleggi",
@@ -890,6 +877,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
       "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16272",
+      "source": "hopkaup",
+      "title": "Infrared verndarhjúpur",
+      "price_isk": 4690,
+      "old_price_isk": 6700,
+      "discount_pct": 30,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
