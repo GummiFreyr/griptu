@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T21:21:23Z",
+  "generated_at": "2026-12-19T02:48:23Z",
   "timezone": "UTC",
   "deal_count": 230,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 128,
-      "seconds": 3.28
+      "seconds": 2.49
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.49
+      "seconds": 1.32
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.31
+      "seconds": 1.19
     },
     "filtered": {
       "before": 246,
@@ -335,6 +335,19 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
+      "id": "hopkaup:16434",
+      "source": "hopkaup",
+      "title": "Domo ClearIce klakavél",
+      "price_isk": 29950,
+      "old_price_isk": 49950,
+      "discount_pct": 40,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16434/main/black-friday-og-cyber-monday-tilbod-domo-clearice-klakavel-a-44-afslaetti-hja1795594877.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:20"
+    },
+    {
       "id": "hopkaup:16432",
       "source": "hopkaup",
       "title": "Domo Spot Cleaner djúphreinsivél",
@@ -359,19 +372,6 @@
       "url": "https://www.hopkaup.is/rafha_domo_hitateppi_jol26",
       "expires": null,
       "listed_at": "2026-12-11T11:01:18"
-    },
-    {
-      "id": "hopkaup:16434",
-      "source": "hopkaup",
-      "title": "Domo ClearIce klakavél",
-      "price_isk": 29950,
-      "old_price_isk": 49950,
-      "discount_pct": 40,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16434/main/black-friday-og-cyber-monday-tilbod-domo-clearice-klakavel-a-44-afslaetti-hja1795594877.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
-      "expires": null,
-      "listed_at": "2026-12-11T11:01:20"
     },
     {
       "id": "hopkaup:16427",
