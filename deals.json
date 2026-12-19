@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T02:48:23Z",
+  "generated_at": "2026-12-19T11:06:52Z",
   "timezone": "UTC",
   "deal_count": 230,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 128,
-      "seconds": 2.49
+      "seconds": 2.97
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.32
+      "seconds": 1.56
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.19
+      "seconds": 1.31
     },
     "filtered": {
       "before": 246,
