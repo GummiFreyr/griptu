@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T11:16:13Z",
+  "generated_at": "2026-12-20T16:23:33Z",
   "timezone": "UTC",
   "deal_count": 230,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 128,
-      "seconds": 2.98
+      "seconds": 3.04
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.29
+      "seconds": 1.66
     },
     "elko": {
       "ok": false,
@@ -335,19 +335,6 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
-      "id": "hopkaup:16432",
-      "source": "hopkaup",
-      "title": "Domo Spot Cleaner djúphreinsivél",
-      "price_isk": 9950,
-      "old_price_isk": 14950,
-      "discount_pct": 33,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
-      "expires": null,
-      "listed_at": "2026-12-11T11:01:16"
-    },
-    {
       "id": "hopkaup:16433",
       "source": "hopkaup",
       "title": "Domo Fleece hitateppi",
@@ -372,6 +359,19 @@
       "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
       "expires": null,
       "listed_at": "2026-12-11T11:01:20"
+    },
+    {
+      "id": "hopkaup:16432",
+      "source": "hopkaup",
+      "title": "Domo Spot Cleaner djúphreinsivél",
+      "price_isk": 9950,
+      "old_price_isk": 14950,
+      "discount_pct": 33,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:16"
     },
     {
       "id": "hopkaup:16427",
@@ -400,19 +400,6 @@
       "listed_at": "2026-12-10T14:39:16"
     },
     {
-      "id": "hopkaup:16425",
-      "source": "hopkaup",
-      "title": "Handgerð bambusbroska – hefðbundið kínverskt handverk",
-      "price_isk": 5694,
-      "old_price_isk": 9490,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16425/main/jolatilbod-handgerd-bambusbroska-hefdbundid-kinverskt-handverk-a-40-afslaetti1796913723.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:11"
-    },
-    {
       "id": "hopkaup:16426",
       "source": "hopkaup",
       "title": "Minoyaki keramikbollar – sett með 5 bollum, Evening Breeze",
@@ -424,6 +411,19 @@
       "url": "https://www.hopkaup.is/ninitakk_minoyaki_5_bolla_sett_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:12"
+    },
+    {
+      "id": "hopkaup:16425",
+      "source": "hopkaup",
+      "title": "Handgerð bambusbroska – hefðbundið kínverskt handverk",
+      "price_isk": 5694,
+      "old_price_isk": 9490,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16425/main/jolatilbod-handgerd-bambusbroska-hefdbundid-kinverskt-handverk-a-40-afslaetti1796913723.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:11"
     },
     {
       "id": "hopkaup:16424",
@@ -452,19 +452,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16422",
-      "source": "hopkaup",
-      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
-      "price_isk": 18830,
-      "old_price_isk": 26900,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:16:20"
-    },
-    {
       "id": "hopkaup:16421",
       "source": "hopkaup",
       "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
@@ -476,6 +463,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:11:34"
+    },
+    {
+      "id": "hopkaup:16422",
+      "source": "hopkaup",
+      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
+      "price_isk": 18830,
+      "old_price_isk": 26900,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:16:20"
     },
     {
       "id": "hopkaup:16420",
@@ -582,19 +582,6 @@
       "listed_at": "2026-12-01T00:00:00"
     },
     {
-      "id": "hopkaup:16410",
-      "source": "hopkaup",
-      "title": "5 medium scrunchies frá Woop Woop",
-      "price_isk": 5500,
-      "old_price_isk": 7950,
-      "discount_pct": 31,
-      "category": "Woop Woop",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/jolagjof-5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1796050691.jpg",
-      "url": "https://www.hopkaup.is/woopwoop_medium_scrunchies_jol26",
-      "expires": null,
-      "listed_at": "2026-12-01T00:00:00"
-    },
-    {
       "id": "hopkaup:16409",
       "source": "hopkaup",
       "title": "5 mini scrunchies frá Woop Woop",
@@ -604,6 +591,19 @@
       "category": "Woop Woop",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/jolagjof-5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1796050685.jpg",
       "url": "https://www.hopkaup.is/woopwoop_mini_scrunchies_jol26",
+      "expires": null,
+      "listed_at": "2026-12-01T00:00:00"
+    },
+    {
+      "id": "hopkaup:16410",
+      "source": "hopkaup",
+      "title": "5 medium scrunchies frá Woop Woop",
+      "price_isk": 5500,
+      "old_price_isk": 7950,
+      "discount_pct": 31,
+      "category": "Woop Woop",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/jolagjof-5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1796050691.jpg",
+      "url": "https://www.hopkaup.is/woopwoop_medium_scrunchies_jol26",
       "expires": null,
       "listed_at": "2026-12-01T00:00:00"
     },
