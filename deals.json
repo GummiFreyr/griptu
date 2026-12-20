@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T16:23:33Z",
+  "generated_at": "2026-12-20T20:49:20Z",
   "timezone": "UTC",
   "deal_count": 230,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 128,
-      "seconds": 3.04
+      "seconds": 2.98
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.66
+      "seconds": 1.32
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.2
+      "seconds": 1.32
     },
     "filtered": {
       "before": 246,
@@ -946,19 +946,6 @@
       "listed_at": "2026-10-24T00:00:00"
     },
     {
-      "id": "hopkaup:16271",
-      "source": "hopkaup",
-      "title": "3x30 min Sogæðameðferð fyrir fótleggi",
-      "price_isk": 11900,
-      "old_price_isk": 18000,
-      "discount_pct": 34,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
-      "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16272",
       "source": "hopkaup",
       "title": "Infrared verndarhjúpur",
@@ -968,6 +955,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16271",
+      "source": "hopkaup",
+      "title": "3x30 min Sogæðameðferð fyrir fótleggi",
+      "price_isk": 11900,
+      "old_price_isk": 18000,
+      "discount_pct": 34,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
+      "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
