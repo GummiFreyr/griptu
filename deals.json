@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T13:38:35Z",
+  "generated_at": "2026-12-21T23:51:22Z",
   "timezone": "UTC",
-  "deal_count": 231,
+  "deal_count": 232,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 129,
-      "seconds": 3.34
+      "count_raw": 130,
+      "seconds": 2.65
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.34
+      "seconds": 1.27
     },
     "elko": {
       "ok": false,
@@ -26,11 +26,11 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.17
+      "seconds": 1.39
     },
     "filtered": {
-      "before": 247,
-      "after": 231,
+      "before": 248,
+      "after": 232,
       "dropped": 16
     }
   },
@@ -73,6 +73,19 @@
       "url": "https://www.hopkaup.is/nlg_spilatimi_haust26",
       "expires": null,
       "listed_at": null
+    },
+    {
+      "id": "hopkaup:16460",
+      "source": "hopkaup",
+      "title": "Gakktu inn í nýtt ár með Gönguhópum austan fjalls",
+      "price_isk": 25130,
+      "old_price_isk": 35900,
+      "discount_pct": 30,
+      "category": "Gönguhópar austan fjalls",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16460/main/gonguhopar-austan-fjalls-gjafabref-i-fellshopinn-eda-fjallahopinn-a-30-afslaetti1797842022.jpg",
+      "url": "https://www.hopkaup.is/gonguhopar_austan_fjalls_vor27",
+      "expires": null,
+      "listed_at": "2026-12-19T00:00:00"
     },
     {
       "id": "hopkaup:16459",
@@ -465,19 +478,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16421",
-      "source": "hopkaup",
-      "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
-      "price_isk": 38850,
-      "old_price_isk": 55500,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16421/main/saelkeranott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819906.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:11:34"
-    },
-    {
       "id": "hopkaup:16422",
       "source": "hopkaup",
       "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
@@ -489,6 +489,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:16:20"
+    },
+    {
+      "id": "hopkaup:16421",
+      "source": "hopkaup",
+      "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
+      "price_isk": 38850,
+      "old_price_isk": 55500,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16421/main/saelkeranott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819906.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:11:34"
     },
     {
       "id": "hopkaup:16420",
@@ -595,19 +608,6 @@
       "listed_at": "2026-12-01T00:00:00"
     },
     {
-      "id": "hopkaup:16409",
-      "source": "hopkaup",
-      "title": "5 mini scrunchies frá Woop Woop",
-      "price_isk": 3500,
-      "old_price_isk": 5450,
-      "discount_pct": 36,
-      "category": "Woop Woop",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/jolagjof-5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1796050685.jpg",
-      "url": "https://www.hopkaup.is/woopwoop_mini_scrunchies_jol26",
-      "expires": null,
-      "listed_at": "2026-12-01T00:00:00"
-    },
-    {
       "id": "hopkaup:16410",
       "source": "hopkaup",
       "title": "5 medium scrunchies frá Woop Woop",
@@ -617,6 +617,19 @@
       "category": "Woop Woop",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/jolagjof-5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1796050691.jpg",
       "url": "https://www.hopkaup.is/woopwoop_medium_scrunchies_jol26",
+      "expires": null,
+      "listed_at": "2026-12-01T00:00:00"
+    },
+    {
+      "id": "hopkaup:16409",
+      "source": "hopkaup",
+      "title": "5 mini scrunchies frá Woop Woop",
+      "price_isk": 3500,
+      "old_price_isk": 5450,
+      "discount_pct": 36,
+      "category": "Woop Woop",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/jolagjof-5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1796050685.jpg",
+      "url": "https://www.hopkaup.is/woopwoop_mini_scrunchies_jol26",
       "expires": null,
       "listed_at": "2026-12-01T00:00:00"
     },
