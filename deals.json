@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T02:48:35Z",
+  "generated_at": "2026-12-21T13:38:35Z",
   "timezone": "UTC",
-  "deal_count": 230,
+  "deal_count": 231,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 128,
-      "seconds": 2.54
+      "count_raw": 129,
+      "seconds": 3.34
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.48
+      "seconds": 1.34
     },
     "elko": {
       "ok": false,
@@ -26,11 +26,11 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.28
+      "seconds": 1.17
     },
     "filtered": {
-      "before": 246,
-      "after": 230,
+      "before": 247,
+      "after": 231,
       "dropped": 16
     }
   },
@@ -309,6 +309,19 @@
       "listed_at": "2026-12-16T00:00:00"
     },
     {
+      "id": "hopkaup:16441",
+      "source": "hopkaup",
+      "title": "CrossFit XY gjafabréf",
+      "price_isk": 20900,
+      "old_price_isk": 29900,
+      "discount_pct": 30,
+      "category": "CFXY",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16441/main/gjafabref-hja-crossfit-xy-grunnnamskeid-10-timar-eda-inneign-a-allt-ad-301797591401.jpg",
+      "url": "https://www.hopkaup.is/cfxy_gjafabref_vetur26",
+      "expires": null,
+      "listed_at": "2026-12-15T09:17:15"
+    },
+    {
       "id": "hopkaup:16439",
       "source": "hopkaup",
       "title": "Augnhára jólabox með lími",
@@ -374,19 +387,6 @@
       "listed_at": "2026-12-11T11:01:20"
     },
     {
-      "id": "hopkaup:16428",
-      "source": "hopkaup",
-      "title": "Handmáluð brún keramikskál með doppum",
-      "price_isk": 1645,
-      "old_price_isk": 3290,
-      "discount_pct": 50,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:16"
-    },
-    {
       "id": "hopkaup:16427",
       "source": "hopkaup",
       "title": "Bólstruð hliðartaska – svört eða græn",
@@ -398,6 +398,19 @@
       "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:14"
+    },
+    {
+      "id": "hopkaup:16428",
+      "source": "hopkaup",
+      "title": "Handmáluð brún keramikskál með doppum",
+      "price_isk": 1645,
+      "old_price_isk": 3290,
+      "discount_pct": 50,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:16"
     },
     {
       "id": "hopkaup:16425",
@@ -803,19 +816,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16334",
-      "source": "hopkaup",
-      "title": "Kjúklingaborgari hjá Top Wings",
-      "price_isk": 1769,
-      "old_price_isk": 2990,
-      "discount_pct": 41,
-      "category": "Top Wings",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16334/main/kjuklingaborgari-ad-eigin-vali-hja-top-wings-i-gardinum-matholl-i-smaralind-a1794218699.jpg",
-      "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:58:07"
-    },
-    {
       "id": "hopkaup:16333",
       "source": "hopkaup",
       "title": "Ostborgari hjá XO",
@@ -827,6 +827,19 @@
       "url": "https://www.hopkaup.is/XO_ostborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:57:57"
+    },
+    {
+      "id": "hopkaup:16334",
+      "source": "hopkaup",
+      "title": "Kjúklingaborgari hjá Top Wings",
+      "price_isk": 1769,
+      "old_price_isk": 2990,
+      "discount_pct": 41,
+      "category": "Top Wings",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16334/main/kjuklingaborgari-ad-eigin-vali-hja-top-wings-i-gardinum-matholl-i-smaralind-a1794218699.jpg",
+      "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:58:07"
     },
     {
       "id": "hopkaup:16330",
