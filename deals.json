@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T20:49:20Z",
+  "generated_at": "2026-12-21T02:48:35Z",
   "timezone": "UTC",
   "deal_count": 230,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 128,
-      "seconds": 2.98
+      "seconds": 2.54
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.32
+      "seconds": 1.48
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.32
+      "seconds": 1.28
     },
     "filtered": {
       "before": 246,
@@ -335,6 +335,19 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
+      "id": "hopkaup:16432",
+      "source": "hopkaup",
+      "title": "Domo Spot Cleaner djúphreinsivél",
+      "price_isk": 9950,
+      "old_price_isk": 14950,
+      "discount_pct": 33,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:16"
+    },
+    {
       "id": "hopkaup:16433",
       "source": "hopkaup",
       "title": "Domo Fleece hitateppi",
@@ -361,17 +374,17 @@
       "listed_at": "2026-12-11T11:01:20"
     },
     {
-      "id": "hopkaup:16432",
+      "id": "hopkaup:16428",
       "source": "hopkaup",
-      "title": "Domo Spot Cleaner djúphreinsivél",
-      "price_isk": 9950,
-      "old_price_isk": 14950,
-      "discount_pct": 33,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
+      "title": "Handmáluð brún keramikskál með doppum",
+      "price_isk": 1645,
+      "old_price_isk": 3290,
+      "discount_pct": 50,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
       "expires": null,
-      "listed_at": "2026-12-11T11:01:16"
+      "listed_at": "2026-12-10T14:39:16"
     },
     {
       "id": "hopkaup:16427",
@@ -387,17 +400,17 @@
       "listed_at": "2026-12-10T14:39:14"
     },
     {
-      "id": "hopkaup:16428",
+      "id": "hopkaup:16425",
       "source": "hopkaup",
-      "title": "Handmáluð brún keramikskál með doppum",
-      "price_isk": 1645,
-      "old_price_isk": 3290,
-      "discount_pct": 50,
+      "title": "Handgerð bambusbroska – hefðbundið kínverskt handverk",
+      "price_isk": 5694,
+      "old_price_isk": 9490,
+      "discount_pct": 40,
       "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16425/main/jolatilbod-handgerd-bambusbroska-hefdbundid-kinverskt-handverk-a-40-afslaetti1796913723.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
       "expires": null,
-      "listed_at": "2026-12-10T14:39:16"
+      "listed_at": "2026-12-10T14:39:11"
     },
     {
       "id": "hopkaup:16426",
@@ -411,19 +424,6 @@
       "url": "https://www.hopkaup.is/ninitakk_minoyaki_5_bolla_sett_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:12"
-    },
-    {
-      "id": "hopkaup:16425",
-      "source": "hopkaup",
-      "title": "Handgerð bambusbroska – hefðbundið kínverskt handverk",
-      "price_isk": 5694,
-      "old_price_isk": 9490,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16425/main/jolatilbod-handgerd-bambusbroska-hefdbundid-kinverskt-handverk-a-40-afslaetti1796913723.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:11"
     },
     {
       "id": "hopkaup:16424",
@@ -803,19 +803,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16333",
-      "source": "hopkaup",
-      "title": "Ostborgari hjá XO",
-      "price_isk": 1679,
-      "old_price_isk": 2899,
-      "discount_pct": 42,
-      "category": "XO",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
-      "url": "https://www.hopkaup.is/XO_ostborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:57:57"
-    },
-    {
       "id": "hopkaup:16334",
       "source": "hopkaup",
       "title": "Kjúklingaborgari hjá Top Wings",
@@ -827,6 +814,19 @@
       "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:58:07"
+    },
+    {
+      "id": "hopkaup:16333",
+      "source": "hopkaup",
+      "title": "Ostborgari hjá XO",
+      "price_isk": 1679,
+      "old_price_isk": 2899,
+      "discount_pct": 42,
+      "category": "XO",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
+      "url": "https://www.hopkaup.is/XO_ostborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:57:57"
     },
     {
       "id": "hopkaup:16330",
@@ -946,19 +946,6 @@
       "listed_at": "2026-10-24T00:00:00"
     },
     {
-      "id": "hopkaup:16272",
-      "source": "hopkaup",
-      "title": "Infrared verndarhjúpur",
-      "price_isk": 4690,
-      "old_price_isk": 6700,
-      "discount_pct": 30,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16271",
       "source": "hopkaup",
       "title": "3x30 min Sogæðameðferð fyrir fótleggi",
@@ -968,6 +955,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
       "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16272",
+      "source": "hopkaup",
+      "title": "Infrared verndarhjúpur",
+      "price_isk": 4690,
+      "old_price_isk": 6700,
+      "discount_pct": 30,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
