@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T03:45:12Z",
+  "generated_at": "2026-12-23T12:45:53Z",
   "timezone": "UTC",
   "deal_count": 231,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 129,
-      "seconds": 2.59
+      "seconds": 2.4
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.48
+      "seconds": 1.55
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.17
+      "seconds": 1.39
     },
     "filtered": {
       "before": 247,
@@ -101,6 +101,19 @@
       "listed_at": "2026-12-18T08:19:56"
     },
     {
+      "id": "hopkaup:16458",
+      "source": "hopkaup",
+      "title": "Daffodil hangandi eyrnalokkar",
+      "price_isk": 2094,
+      "old_price_isk": 3490,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16458/main/jolatilbod-daffodil-hangandi-eyrnalokkar-a-40-afslaetti-hja-ninitakk1797498331.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:04:07"
+    },
+    {
       "id": "hopkaup:16456",
       "source": "hopkaup",
       "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
@@ -125,19 +138,6 @@
       "url": "https://www.hopkaup.is/ninitakk_snowfall_perlueyrnalokkar_jol26",
       "expires": null,
       "listed_at": "2026-12-17T09:03:44"
-    },
-    {
-      "id": "hopkaup:16458",
-      "source": "hopkaup",
-      "title": "Daffodil hangandi eyrnalokkar",
-      "price_isk": 2094,
-      "old_price_isk": 3490,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16458/main/jolatilbod-daffodil-hangandi-eyrnalokkar-a-40-afslaetti-hja-ninitakk1797498331.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
-      "expires": null,
-      "listed_at": "2026-12-17T09:04:07"
     },
     {
       "id": "hopkaup:16455",
@@ -361,19 +361,6 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
-      "id": "hopkaup:16434",
-      "source": "hopkaup",
-      "title": "Domo ClearIce klakavél",
-      "price_isk": 29950,
-      "old_price_isk": 49950,
-      "discount_pct": 40,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16434/main/black-friday-og-cyber-monday-tilbod-domo-clearice-klakavel-a-44-afslaetti-hja1795594877.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
-      "expires": null,
-      "listed_at": "2026-12-11T11:01:20"
-    },
-    {
       "id": "hopkaup:16432",
       "source": "hopkaup",
       "title": "Domo Spot Cleaner djúphreinsivél",
@@ -387,17 +374,17 @@
       "listed_at": "2026-12-11T11:01:16"
     },
     {
-      "id": "hopkaup:16427",
+      "id": "hopkaup:16434",
       "source": "hopkaup",
-      "title": "Bólstruð hliðartaska – svört eða græn",
-      "price_isk": 2895,
-      "old_price_isk": 5790,
-      "discount_pct": 50,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16427/main/jolatilbod-bolstrud-hlidartaska-svort-eda-graen-a-50-afslaetti-hja-ninitakk1796913750.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
+      "title": "Domo ClearIce klakavél",
+      "price_isk": 29950,
+      "old_price_isk": 49950,
+      "discount_pct": 40,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16434/main/black-friday-og-cyber-monday-tilbod-domo-clearice-klakavel-a-44-afslaetti-hja1795594877.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
       "expires": null,
-      "listed_at": "2026-12-10T14:39:14"
+      "listed_at": "2026-12-11T11:01:20"
     },
     {
       "id": "hopkaup:16428",
@@ -413,17 +400,17 @@
       "listed_at": "2026-12-10T14:39:16"
     },
     {
-      "id": "hopkaup:16426",
+      "id": "hopkaup:16427",
       "source": "hopkaup",
-      "title": "Minoyaki keramikbollar – sett með 5 bollum, Evening Breeze",
-      "price_isk": 8940,
-      "old_price_isk": 14900,
-      "discount_pct": 40,
+      "title": "Bólstruð hliðartaska – svört eða græn",
+      "price_isk": 2895,
+      "old_price_isk": 5790,
+      "discount_pct": 50,
       "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16426/main/jolatilbod-japanskir-minoyaki-keramikbollar-sett-med-5-bollum-evening-breeze-a1796913738.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_minoyaki_5_bolla_sett_jol26",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16427/main/jolatilbod-bolstrud-hlidartaska-svort-eda-graen-a-50-afslaetti-hja-ninitakk1796913750.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
       "expires": null,
-      "listed_at": "2026-12-10T14:39:12"
+      "listed_at": "2026-12-10T14:39:14"
     },
     {
       "id": "hopkaup:16425",
@@ -437,6 +424,19 @@
       "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:11"
+    },
+    {
+      "id": "hopkaup:16426",
+      "source": "hopkaup",
+      "title": "Minoyaki keramikbollar – sett með 5 bollum, Evening Breeze",
+      "price_isk": 8940,
+      "old_price_isk": 14900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16426/main/jolatilbod-japanskir-minoyaki-keramikbollar-sett-med-5-bollum-evening-breeze-a1796913738.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_minoyaki_5_bolla_sett_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:12"
     },
     {
       "id": "hopkaup:16424",
@@ -816,19 +816,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16333",
-      "source": "hopkaup",
-      "title": "Ostborgari hjá XO",
-      "price_isk": 1679,
-      "old_price_isk": 2899,
-      "discount_pct": 42,
-      "category": "XO",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
-      "url": "https://www.hopkaup.is/XO_ostborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:57:57"
-    },
-    {
       "id": "hopkaup:16334",
       "source": "hopkaup",
       "title": "Kjúklingaborgari hjá Top Wings",
@@ -840,6 +827,19 @@
       "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:58:07"
+    },
+    {
+      "id": "hopkaup:16333",
+      "source": "hopkaup",
+      "title": "Ostborgari hjá XO",
+      "price_isk": 1679,
+      "old_price_isk": 2899,
+      "discount_pct": 42,
+      "category": "XO",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
+      "url": "https://www.hopkaup.is/XO_ostborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:57:57"
     },
     {
       "id": "hopkaup:16330",
@@ -985,19 +985,6 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
-      "id": "hopkaup:16269",
-      "source": "hopkaup",
-      "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
-      "price_isk": 9450,
-      "old_price_isk": 18900,
-      "discount_pct": 50,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16269/main/avaxtasyrumedferd-hja-heilsu-utlit1705405141.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_avaxtasyrumedferd_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16270",
       "source": "hopkaup",
       "title": "Tannhvíttun",
@@ -1007,6 +994,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16269",
+      "source": "hopkaup",
+      "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
+      "price_isk": 9450,
+      "old_price_isk": 18900,
+      "discount_pct": 50,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16269/main/avaxtasyrumedferd-hja-heilsu-utlit1705405141.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_avaxtasyrumedferd_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
