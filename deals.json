@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T22:33:18Z",
+  "generated_at": "2026-12-23T03:45:12Z",
   "timezone": "UTC",
   "deal_count": 231,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 129,
-      "seconds": 2.8
+      "seconds": 2.59
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.32
+      "seconds": 1.48
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.48
+      "seconds": 1.17
     },
     "filtered": {
       "before": 247,
@@ -361,19 +361,6 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
-      "id": "hopkaup:16432",
-      "source": "hopkaup",
-      "title": "Domo Spot Cleaner djúphreinsivél",
-      "price_isk": 9950,
-      "old_price_isk": 14950,
-      "discount_pct": 33,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
-      "expires": null,
-      "listed_at": "2026-12-11T11:01:16"
-    },
-    {
       "id": "hopkaup:16434",
       "source": "hopkaup",
       "title": "Domo ClearIce klakavél",
@@ -385,6 +372,19 @@
       "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
       "expires": null,
       "listed_at": "2026-12-11T11:01:20"
+    },
+    {
+      "id": "hopkaup:16432",
+      "source": "hopkaup",
+      "title": "Domo Spot Cleaner djúphreinsivél",
+      "price_isk": 9950,
+      "old_price_isk": 14950,
+      "discount_pct": 33,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:16"
     },
     {
       "id": "hopkaup:16427",
@@ -465,19 +465,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16422",
-      "source": "hopkaup",
-      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
-      "price_isk": 18830,
-      "old_price_isk": 26900,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:16:20"
-    },
-    {
       "id": "hopkaup:16421",
       "source": "hopkaup",
       "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
@@ -489,6 +476,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:11:34"
+    },
+    {
+      "id": "hopkaup:16422",
+      "source": "hopkaup",
+      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
+      "price_isk": 18830,
+      "old_price_isk": 26900,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:16:20"
     },
     {
       "id": "hopkaup:16420",
@@ -959,19 +959,6 @@
       "listed_at": "2026-10-24T00:00:00"
     },
     {
-      "id": "hopkaup:16272",
-      "source": "hopkaup",
-      "title": "Infrared verndarhjúpur",
-      "price_isk": 4690,
-      "old_price_isk": 6700,
-      "discount_pct": 30,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16271",
       "source": "hopkaup",
       "title": "3x30 min Sogæðameðferð fyrir fótleggi",
@@ -981,6 +968,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
       "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16272",
+      "source": "hopkaup",
+      "title": "Infrared verndarhjúpur",
+      "price_isk": 4690,
+      "old_price_isk": 6700,
+      "discount_pct": 30,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
