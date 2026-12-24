@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T03:48:09Z",
+  "generated_at": "2026-12-24T12:51:45Z",
   "timezone": "UTC",
   "deal_count": 231,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 129,
-      "seconds": 2.62
+      "seconds": 2.88
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.28
+      "seconds": 1.54
     },
     "elko": {
       "ok": false,
@@ -101,6 +101,19 @@
       "listed_at": "2026-12-18T08:19:56"
     },
     {
+      "id": "hopkaup:16458",
+      "source": "hopkaup",
+      "title": "Daffodil hangandi eyrnalokkar",
+      "price_isk": 2094,
+      "old_price_isk": 3490,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16458/main/jolatilbod-daffodil-hangandi-eyrnalokkar-a-40-afslaetti-hja-ninitakk1797498331.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:04:07"
+    },
+    {
       "id": "hopkaup:16456",
       "source": "hopkaup",
       "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
@@ -125,19 +138,6 @@
       "url": "https://www.hopkaup.is/ninitakk_snowfall_perlueyrnalokkar_jol26",
       "expires": null,
       "listed_at": "2026-12-17T09:03:44"
-    },
-    {
-      "id": "hopkaup:16458",
-      "source": "hopkaup",
-      "title": "Daffodil hangandi eyrnalokkar",
-      "price_isk": 2094,
-      "old_price_isk": 3490,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16458/main/jolatilbod-daffodil-hangandi-eyrnalokkar-a-40-afslaetti-hja-ninitakk1797498331.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
-      "expires": null,
-      "listed_at": "2026-12-17T09:04:07"
     },
     {
       "id": "hopkaup:16455",
@@ -387,19 +387,6 @@
       "listed_at": "2026-12-11T11:01:20"
     },
     {
-      "id": "hopkaup:16427",
-      "source": "hopkaup",
-      "title": "Bólstruð hliðartaska – svört eða græn",
-      "price_isk": 2895,
-      "old_price_isk": 5790,
-      "discount_pct": 50,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16427/main/jolatilbod-bolstrud-hlidartaska-svort-eda-graen-a-50-afslaetti-hja-ninitakk1796913750.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:14"
-    },
-    {
       "id": "hopkaup:16428",
       "source": "hopkaup",
       "title": "Handmáluð brún keramikskál með doppum",
@@ -411,6 +398,19 @@
       "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:16"
+    },
+    {
+      "id": "hopkaup:16427",
+      "source": "hopkaup",
+      "title": "Bólstruð hliðartaska – svört eða græn",
+      "price_isk": 2895,
+      "old_price_isk": 5790,
+      "discount_pct": 50,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16427/main/jolatilbod-bolstrud-hlidartaska-svort-eda-graen-a-50-afslaetti-hja-ninitakk1796913750.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:14"
     },
     {
       "id": "hopkaup:16425",
@@ -465,19 +465,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16422",
-      "source": "hopkaup",
-      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
-      "price_isk": 18830,
-      "old_price_isk": 26900,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:16:20"
-    },
-    {
       "id": "hopkaup:16421",
       "source": "hopkaup",
       "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
@@ -489,6 +476,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:11:34"
+    },
+    {
+      "id": "hopkaup:16422",
+      "source": "hopkaup",
+      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
+      "price_isk": 18830,
+      "old_price_isk": 26900,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:16:20"
     },
     {
       "id": "hopkaup:16420",
@@ -595,19 +595,6 @@
       "listed_at": "2026-12-01T00:00:00"
     },
     {
-      "id": "hopkaup:16410",
-      "source": "hopkaup",
-      "title": "5 medium scrunchies frá Woop Woop",
-      "price_isk": 5500,
-      "old_price_isk": 7950,
-      "discount_pct": 31,
-      "category": "Woop Woop",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/jolagjof-5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1796050691.jpg",
-      "url": "https://www.hopkaup.is/woopwoop_medium_scrunchies_jol26",
-      "expires": null,
-      "listed_at": "2026-12-01T00:00:00"
-    },
-    {
       "id": "hopkaup:16409",
       "source": "hopkaup",
       "title": "5 mini scrunchies frá Woop Woop",
@@ -617,6 +604,19 @@
       "category": "Woop Woop",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/jolagjof-5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1796050685.jpg",
       "url": "https://www.hopkaup.is/woopwoop_mini_scrunchies_jol26",
+      "expires": null,
+      "listed_at": "2026-12-01T00:00:00"
+    },
+    {
+      "id": "hopkaup:16410",
+      "source": "hopkaup",
+      "title": "5 medium scrunchies frá Woop Woop",
+      "price_isk": 5500,
+      "old_price_isk": 7950,
+      "discount_pct": 31,
+      "category": "Woop Woop",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/jolagjof-5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1796050691.jpg",
+      "url": "https://www.hopkaup.is/woopwoop_medium_scrunchies_jol26",
       "expires": null,
       "listed_at": "2026-12-01T00:00:00"
     },
@@ -816,19 +816,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16333",
-      "source": "hopkaup",
-      "title": "Ostborgari hjá XO",
-      "price_isk": 1679,
-      "old_price_isk": 2899,
-      "discount_pct": 42,
-      "category": "XO",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
-      "url": "https://www.hopkaup.is/XO_ostborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:57:57"
-    },
-    {
       "id": "hopkaup:16334",
       "source": "hopkaup",
       "title": "Kjúklingaborgari hjá Top Wings",
@@ -840,6 +827,19 @@
       "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:58:07"
+    },
+    {
+      "id": "hopkaup:16333",
+      "source": "hopkaup",
+      "title": "Ostborgari hjá XO",
+      "price_isk": 1679,
+      "old_price_isk": 2899,
+      "discount_pct": 42,
+      "category": "XO",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
+      "url": "https://www.hopkaup.is/XO_ostborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:57:57"
     },
     {
       "id": "hopkaup:16330",
