@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T22:15:27Z",
+  "generated_at": "2026-12-25T03:32:39Z",
   "timezone": "UTC",
-  "deal_count": 231,
+  "deal_count": 229,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 129,
-      "seconds": 2.52
+      "count_raw": 127,
+      "seconds": 3.1
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.51
+      "seconds": 1.45
     },
     "elko": {
       "ok": false,
@@ -26,11 +26,11 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.24
+      "seconds": 1.17
     },
     "filtered": {
-      "before": 247,
-      "after": 231,
+      "before": 245,
+      "after": 229,
       "dropped": 16
     }
   },
@@ -985,19 +985,6 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
-      "id": "hopkaup:16269",
-      "source": "hopkaup",
-      "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
-      "price_isk": 9450,
-      "old_price_isk": 18900,
-      "discount_pct": 50,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16269/main/avaxtasyrumedferd-hja-heilsu-utlit1705405141.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_avaxtasyrumedferd_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16270",
       "source": "hopkaup",
       "title": "Tannhvíttun",
@@ -1007,6 +994,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16269",
+      "source": "hopkaup",
+      "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
+      "price_isk": 9450,
+      "old_price_isk": 18900,
+      "discount_pct": 50,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16269/main/avaxtasyrumedferd-hja-heilsu-utlit1705405141.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_avaxtasyrumedferd_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
@@ -1100,32 +1100,6 @@
       "url": "https://www.hopkaup.is/happyhair_growus_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
-    },
-    {
-      "id": "hopkaup:16255",
-      "source": "hopkaup",
-      "title": "Skemmtisvæðið í Smárabíó",
-      "price_isk": 2392,
-      "old_price_isk": 2990,
-      "discount_pct": 20,
-      "category": "Smárabíó",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16255/main/ofurtilbod-hja-skemmtisvaedinu-i-smarabio-60-minutna-kort-i-leiktaekjasal-adeins1792081502.jpg",
-      "url": "https://www.hopkaup.is/smarabio_skemmtisvaedi_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T19:00:00"
-    },
-    {
-      "id": "hopkaup:16252",
-      "source": "hopkaup",
-      "title": "Gjafabréf í bíó",
-      "price_isk": 2056,
-      "old_price_isk": 2570,
-      "discount_pct": 20,
-      "category": "Smárabíó",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16252/main/singles-day-tilbod-a-almennum-biomidum-hja-smarabio1792080398.jpg",
-      "url": "https://www.hopkaup.is/smarabio_biomidi_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T19:00:00"
     },
     {
       "id": "hopkaup:16249",
