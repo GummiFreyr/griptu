@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T22:14:31Z",
+  "generated_at": "2026-12-26T03:30:03Z",
   "timezone": "UTC",
   "deal_count": 229,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 127,
-      "seconds": 2.54
+      "seconds": 2.75
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 78,
-      "seconds": 1.48
+      "seconds": 1.43
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.58
+      "seconds": 1.31
     },
     "filtered": {
       "before": 245,
@@ -2701,32 +2701,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-n030",
-      "source": "perks",
-      "title": "Neó Pizza - Laugavegur — 2 fyrir 1: Slæsur",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n030",
-      "expires": "Gildir alla daga, 11:30–17 og 20–22",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n083",
-      "source": "perks",
-      "title": "Magic Ice bar & gallery — 2 fyrir 1: Moment of frost",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n083",
-      "expires": "Gildir alla daga, kl. 16–22",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-n116",
       "source": "perks",
       "title": "Hótel Breiðdalsvík — 2 fyrir 1: Tvær nætur. Eitt verð. Tvöfalt meiri tími til að njóta.",
@@ -2763,19 +2737,6 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-s03",
       "expires": "Gildir alla daga",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-s06",
-      "source": "perks",
-      "title": "Lebowski bar — 2 fyrir 1 af hamborgara mánaðarins með frönskum og gosi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Síminn Pay · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-s06",
-      "expires": "Gildir alla daga, kl. 11–22",
       "listed_at": null
     },
     {
@@ -3009,6 +2970,45 @@
       "category": "Íslandsbanki · Staðsetning ekki skráð",
       "image": null,
       "url": "https://perks.is/tilbod/#t-i34",
+      "expires": "Gildir alla daga",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-i35",
+      "source": "perks",
+      "title": "LYST Lystigarðinum — 15% endurgreiðsla, allt að 1.000 kr.",
+      "price_isk": 1000,
+      "old_price_isk": 1176,
+      "discount_pct": 15,
+      "category": "Íslandsbanki · Staðsetning ekki skráð",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-i35",
+      "expires": "Gildir alla daga",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-i36",
+      "source": "perks",
+      "title": "Kaffi LYST — 15% endurgreiðsla, allt að 1.000 kr.",
+      "price_isk": 1000,
+      "old_price_isk": 1176,
+      "discount_pct": 15,
+      "category": "Íslandsbanki · Staðsetning ekki skráð",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-i36",
+      "expires": "Gildir alla daga",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-i37",
+      "source": "perks",
+      "title": "Fjöruborðið — 15% endurgreiðsla, allt að 5.000 kr.",
+      "price_isk": 5000,
+      "old_price_isk": 5882,
+      "discount_pct": 15,
+      "category": "Íslandsbanki · Staðsetning ekki skráð",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-i37",
       "expires": "Gildir alla daga",
       "listed_at": null
     }
