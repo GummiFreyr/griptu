@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T14:03:15Z",
+  "generated_at": "2026-12-29T22:53:54Z",
   "timezone": "UTC",
   "deal_count": 197,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 127,
-      "seconds": 2.87
+      "seconds": 2.52
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 45,
-      "seconds": 1.39
+      "seconds": 1.3
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.44
+      "seconds": 1.2
     },
     "filtered": {
       "before": 212,
@@ -101,6 +101,19 @@
       "listed_at": "2026-12-18T08:19:56"
     },
     {
+      "id": "hopkaup:16457",
+      "source": "hopkaup",
+      "title": "Snowfall Akoya-perlueyrnalokkar",
+      "price_isk": 11340,
+      "old_price_isk": 18900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16457/main/jolatilbod-snowfall-eyrnalokkar-med-akoya-perlum-a-40-afslaetti-hja-ninitakk1797498318.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_snowfall_perlueyrnalokkar_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:03:44"
+    },
+    {
       "id": "hopkaup:16458",
       "source": "hopkaup",
       "title": "Daffodil hangandi eyrnalokkar",
@@ -125,19 +138,6 @@
       "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
       "expires": null,
       "listed_at": "2026-12-17T09:03:30"
-    },
-    {
-      "id": "hopkaup:16457",
-      "source": "hopkaup",
-      "title": "Snowfall Akoya-perlueyrnalokkar",
-      "price_isk": 11340,
-      "old_price_isk": 18900,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16457/main/jolatilbod-snowfall-eyrnalokkar-med-akoya-perlum-a-40-afslaetti-hja-ninitakk1797498318.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_snowfall_perlueyrnalokkar_jol26",
-      "expires": null,
-      "listed_at": "2026-12-17T09:03:44"
     },
     {
       "id": "hopkaup:16455",
@@ -387,19 +387,6 @@
       "listed_at": "2026-12-11T11:01:20"
     },
     {
-      "id": "hopkaup:16428",
-      "source": "hopkaup",
-      "title": "Handmáluð brún keramikskál með doppum",
-      "price_isk": 1645,
-      "old_price_isk": 3290,
-      "discount_pct": 50,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:16"
-    },
-    {
       "id": "hopkaup:16427",
       "source": "hopkaup",
       "title": "Bólstruð hliðartaska – svört eða græn",
@@ -411,6 +398,19 @@
       "url": "https://www.hopkaup.is/ninitakk_hlidartaska_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:14"
+    },
+    {
+      "id": "hopkaup:16428",
+      "source": "hopkaup",
+      "title": "Handmáluð brún keramikskál með doppum",
+      "price_isk": 1645,
+      "old_price_isk": 3290,
+      "discount_pct": 50,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16428/main/jolatilbod-handmalud-brun-keramikskal-med-doppum-a-50-afslaetti-hja-ninitakk1796913754.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_keramikskal_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:16"
     },
     {
       "id": "hopkaup:16425",
@@ -816,19 +816,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16334",
-      "source": "hopkaup",
-      "title": "Kjúklingaborgari hjá Top Wings",
-      "price_isk": 1769,
-      "old_price_isk": 2990,
-      "discount_pct": 41,
-      "category": "Top Wings",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16334/main/kjuklingaborgari-ad-eigin-vali-hja-top-wings-i-gardinum-matholl-i-smaralind-a1794218699.jpg",
-      "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:58:07"
-    },
-    {
       "id": "hopkaup:16333",
       "source": "hopkaup",
       "title": "Ostborgari hjá XO",
@@ -840,6 +827,19 @@
       "url": "https://www.hopkaup.is/XO_ostborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:57:57"
+    },
+    {
+      "id": "hopkaup:16334",
+      "source": "hopkaup",
+      "title": "Kjúklingaborgari hjá Top Wings",
+      "price_isk": 1769,
+      "old_price_isk": 2990,
+      "discount_pct": 41,
+      "category": "Top Wings",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16334/main/kjuklingaborgari-ad-eigin-vali-hja-top-wings-i-gardinum-matholl-i-smaralind-a1794218699.jpg",
+      "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:58:07"
     },
     {
       "id": "hopkaup:16330",
@@ -985,19 +985,6 @@
       "listed_at": "2026-10-31T21:00:00"
     },
     {
-      "id": "hopkaup:16270",
-      "source": "hopkaup",
-      "title": "Tannhvíttun",
-      "price_isk": 9950,
-      "old_price_isk": 19900,
-      "discount_pct": 50,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16269",
       "source": "hopkaup",
       "title": "Ávaxtasýrumeðferð hjá Heilsu & Útlit",
@@ -1007,6 +994,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16269/main/avaxtasyrumedferd-hja-heilsu-utlit1705405141.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_avaxtasyrumedferd_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16270",
+      "source": "hopkaup",
+      "title": "Tannhvíttun",
+      "price_isk": 9950,
+      "old_price_isk": 19900,
+      "discount_pct": 50,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16270/main/thu-brosir-breidar-eftir-tannhvittun-i-60-min-hja-heilsu-og-utlit1771836661.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_tannhvittun_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
