@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T22:53:54Z",
+  "generated_at": "2026-12-30T03:51:40Z",
   "timezone": "UTC",
   "deal_count": 197,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 127,
-      "seconds": 2.52
+      "seconds": 3.16
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 45,
-      "seconds": 1.3
+      "seconds": 1.61
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.2
+      "seconds": 1.32
     },
     "filtered": {
       "before": 212,
@@ -101,6 +101,19 @@
       "listed_at": "2026-12-18T08:19:56"
     },
     {
+      "id": "hopkaup:16456",
+      "source": "hopkaup",
+      "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
+      "price_isk": 10740,
+      "old_price_isk": 17900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16456/main/jolatilbod-japanskur-lakkadur-skartgripakassi-gullkimono-a-40-afslaetti-hja1797498308.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:03:30"
+    },
+    {
       "id": "hopkaup:16457",
       "source": "hopkaup",
       "title": "Snowfall Akoya-perlueyrnalokkar",
@@ -125,19 +138,6 @@
       "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
       "expires": null,
       "listed_at": "2026-12-17T09:04:07"
-    },
-    {
-      "id": "hopkaup:16456",
-      "source": "hopkaup",
-      "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
-      "price_isk": 10740,
-      "old_price_isk": 17900,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16456/main/jolatilbod-japanskur-lakkadur-skartgripakassi-gullkimono-a-40-afslaetti-hja1797498308.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
-      "expires": null,
-      "listed_at": "2026-12-17T09:03:30"
     },
     {
       "id": "hopkaup:16455",
@@ -361,19 +361,6 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
-      "id": "hopkaup:16432",
-      "source": "hopkaup",
-      "title": "Domo Spot Cleaner djúphreinsivél",
-      "price_isk": 9950,
-      "old_price_isk": 14950,
-      "discount_pct": 33,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
-      "expires": null,
-      "listed_at": "2026-12-11T11:01:16"
-    },
-    {
       "id": "hopkaup:16434",
       "source": "hopkaup",
       "title": "Domo ClearIce klakavél",
@@ -385,6 +372,19 @@
       "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
       "expires": null,
       "listed_at": "2026-12-11T11:01:20"
+    },
+    {
+      "id": "hopkaup:16432",
+      "source": "hopkaup",
+      "title": "Domo Spot Cleaner djúphreinsivél",
+      "price_isk": 9950,
+      "old_price_isk": 14950,
+      "discount_pct": 33,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16432/main/black-friday-og-cyber-monday-tilbod-domo-spot-cleaner-djuphreinsivel-a-411795594864.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:16"
     },
     {
       "id": "hopkaup:16427",
