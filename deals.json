@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T13:15:13Z",
+  "generated_at": "2026-12-30T23:00:04Z",
   "timezone": "UTC",
   "deal_count": 196,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 127,
-      "seconds": 2.8
+      "seconds": 2.54
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 45,
-      "seconds": 1.39
+      "seconds": 1.47
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.48
+      "seconds": 1.28
     },
     "filtered": {
       "before": 212,
@@ -101,6 +101,19 @@
       "listed_at": "2026-12-18T08:19:56"
     },
     {
+      "id": "hopkaup:16456",
+      "source": "hopkaup",
+      "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
+      "price_isk": 10740,
+      "old_price_isk": 17900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16456/main/jolatilbod-japanskur-lakkadur-skartgripakassi-gullkimono-a-40-afslaetti-hja1797498308.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:03:30"
+    },
+    {
       "id": "hopkaup:16457",
       "source": "hopkaup",
       "title": "Snowfall Akoya-perlueyrnalokkar",
@@ -125,19 +138,6 @@
       "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
       "expires": null,
       "listed_at": "2026-12-17T09:04:07"
-    },
-    {
-      "id": "hopkaup:16456",
-      "source": "hopkaup",
-      "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
-      "price_isk": 10740,
-      "old_price_isk": 17900,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16456/main/jolatilbod-japanskur-lakkadur-skartgripakassi-gullkimono-a-40-afslaetti-hja1797498308.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
-      "expires": null,
-      "listed_at": "2026-12-17T09:03:30"
     },
     {
       "id": "hopkaup:16455",
@@ -361,19 +361,6 @@
       "listed_at": "2026-12-11T11:01:22"
     },
     {
-      "id": "hopkaup:16434",
-      "source": "hopkaup",
-      "title": "Domo ClearIce klakavél",
-      "price_isk": 29950,
-      "old_price_isk": 49950,
-      "discount_pct": 40,
-      "category": "Rafha",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16434/main/black-friday-og-cyber-monday-tilbod-domo-clearice-klakavel-a-44-afslaetti-hja1795594877.jpg",
-      "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
-      "expires": null,
-      "listed_at": "2026-12-11T11:01:20"
-    },
-    {
       "id": "hopkaup:16432",
       "source": "hopkaup",
       "title": "Domo Spot Cleaner djúphreinsivél",
@@ -385,6 +372,19 @@
       "url": "https://www.hopkaup.is/rafha_domo_djuphreinsivel_jol26",
       "expires": null,
       "listed_at": "2026-12-11T11:01:16"
+    },
+    {
+      "id": "hopkaup:16434",
+      "source": "hopkaup",
+      "title": "Domo ClearIce klakavél",
+      "price_isk": 29950,
+      "old_price_isk": 49950,
+      "discount_pct": 40,
+      "category": "Rafha",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16434/main/black-friday-og-cyber-monday-tilbod-domo-clearice-klakavel-a-44-afslaetti-hja1795594877.jpg",
+      "url": "https://www.hopkaup.is/rafha_domo_clearice_klakavel_jol26",
+      "expires": null,
+      "listed_at": "2026-12-11T11:01:20"
     },
     {
       "id": "hopkaup:16427",
@@ -816,19 +816,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16333",
-      "source": "hopkaup",
-      "title": "Ostborgari hjá XO",
-      "price_isk": 1679,
-      "old_price_isk": 2899,
-      "discount_pct": 42,
-      "category": "XO",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
-      "url": "https://www.hopkaup.is/XO_ostborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:57:57"
-    },
-    {
       "id": "hopkaup:16334",
       "source": "hopkaup",
       "title": "Kjúklingaborgari hjá Top Wings",
@@ -840,6 +827,19 @@
       "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:58:07"
+    },
+    {
+      "id": "hopkaup:16333",
+      "source": "hopkaup",
+      "title": "Ostborgari hjá XO",
+      "price_isk": 1679,
+      "old_price_isk": 2899,
+      "discount_pct": 42,
+      "category": "XO",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
+      "url": "https://www.hopkaup.is/XO_ostborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:57:57"
     },
     {
       "id": "hopkaup:16330",
@@ -959,19 +959,6 @@
       "listed_at": "2026-10-24T00:00:00"
     },
     {
-      "id": "hopkaup:16271",
-      "source": "hopkaup",
-      "title": "3x30 min Sogæðameðferð fyrir fótleggi",
-      "price_isk": 11900,
-      "old_price_isk": 18000,
-      "discount_pct": 34,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
-      "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16272",
       "source": "hopkaup",
       "title": "Infrared verndarhjúpur",
@@ -981,6 +968,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16271",
+      "source": "hopkaup",
+      "title": "3x30 min Sogæðameðferð fyrir fótleggi",
+      "price_isk": 11900,
+      "old_price_isk": 18000,
+      "discount_pct": 34,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
+      "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
