@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T03:51:40Z",
+  "generated_at": "2026-12-30T13:15:13Z",
   "timezone": "UTC",
-  "deal_count": 197,
+  "deal_count": 196,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 127,
-      "seconds": 3.16
+      "seconds": 2.8
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 45,
-      "seconds": 1.61
+      "seconds": 1.39
     },
     "elko": {
       "ok": false,
@@ -26,12 +26,12 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.32
+      "seconds": 1.48
     },
     "filtered": {
       "before": 212,
-      "after": 197,
-      "dropped": 15
+      "after": 196,
+      "dropped": 16
     }
   },
   "deals": [
@@ -101,19 +101,6 @@
       "listed_at": "2026-12-18T08:19:56"
     },
     {
-      "id": "hopkaup:16456",
-      "source": "hopkaup",
-      "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
-      "price_isk": 10740,
-      "old_price_isk": 17900,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16456/main/jolatilbod-japanskur-lakkadur-skartgripakassi-gullkimono-a-40-afslaetti-hja1797498308.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
-      "expires": null,
-      "listed_at": "2026-12-17T09:03:30"
-    },
-    {
       "id": "hopkaup:16457",
       "source": "hopkaup",
       "title": "Snowfall Akoya-perlueyrnalokkar",
@@ -138,6 +125,19 @@
       "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
       "expires": null,
       "listed_at": "2026-12-17T09:04:07"
+    },
+    {
+      "id": "hopkaup:16456",
+      "source": "hopkaup",
+      "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
+      "price_isk": 10740,
+      "old_price_isk": 17900,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16456/main/jolatilbod-japanskur-lakkadur-skartgripakassi-gullkimono-a-40-afslaetti-hja1797498308.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_skartgripakassi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:03:30"
     },
     {
       "id": "hopkaup:16455",
@@ -589,7 +589,7 @@
       "old_price_isk": 7460,
       "discount_pct": 33,
       "category": "Woop Woop",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16411/main/jolagjof-4-kisustudpudar-fyrir-kottinn-fra-woop-woop-a-33-afslaetti1796050696.jpg",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16411/main/4-kisustudpudar-fyrir-kottinn-fra-woop-woop-a-33-afslaetti1798635783.jpg",
       "url": "https://www.hopkaup.is/woopwoop_kisustudpudar_jol26",
       "expires": null,
       "listed_at": "2026-12-01T00:00:00"
@@ -602,7 +602,7 @@
       "old_price_isk": 5450,
       "discount_pct": 36,
       "category": "Woop Woop",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/jolagjof-5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1796050685.jpg",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16409/main/5-mini-scrunchies-harteygjur-fra-woop-woop-a-36-afslaetti1798635756.jpg",
       "url": "https://www.hopkaup.is/woopwoop_mini_scrunchies_jol26",
       "expires": null,
       "listed_at": "2026-12-01T00:00:00"
@@ -615,7 +615,7 @@
       "old_price_isk": 7950,
       "discount_pct": 31,
       "category": "Woop Woop",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/jolagjof-5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1796050691.jpg",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16410/main/5-medium-scrunchies-harteygjur-fra-woop-woop-a-31-afslaetti1798635720.jpg",
       "url": "https://www.hopkaup.is/woopwoop_medium_scrunchies_jol26",
       "expires": null,
       "listed_at": "2026-12-01T00:00:00"
@@ -2317,10 +2317,10 @@
       "price_isk": null,
       "old_price_isk": null,
       "discount_pct": 10,
-      "category": "Arion Einkaklúbburinn · 108 Reykjavík",
+      "category": "Arion NLFÍ · 108 Reykjavík",
       "image": null,
       "url": "https://perks.is/tilbod/#t-f16",
-      "expires": "Gildir mánudaga til laugardaga Fjölnota",
+      "expires": "Arion: Gildir mánudaga til laugardaga",
       "listed_at": null
     },
     {
@@ -2373,6 +2373,19 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-f21",
       "expires": "Gildir sunnudaga til fimmtudaga Fjölnota",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-f22",
+      "source": "perks",
+      "title": "OTO veitingahús — 25% af samsettum seðlum, Kaiseki og Miyabi",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 25,
+      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f22",
+      "expires": "Gildir miðvikudaga og fimmtudaga Fjölnota",
       "listed_at": null
     },
     {
@@ -2438,6 +2451,32 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-f35",
       "expires": "Gildir alla daga Fjölnota",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-f36",
+      "source": "perks",
+      "title": "Veitingastaðurinn Monkeys — 2 fyrir 1 af aðalréttum í hádeginu",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f36",
+      "expires": "Gildir á miðvikudögum, kl. 11:30–14 Fjölnota",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-f37",
+      "source": "perks",
+      "title": "Veitingastaðurinn Monkeys — 2 fyrir 1 af stökum steikum á suður-amerískum steikarseðli",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-f37",
+      "expires": "Gildir á miðvikudögum, kl. 17–22 Fjölnota",
       "listed_at": null
     },
     {
@@ -2532,19 +2571,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-n004",
-      "source": "perks",
-      "title": "Kringlukráin — 2 fyrir 1: Pizzur",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 103 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n004",
-      "expires": "Gildir mánudaga og þriðjudaga, kl. 11:30–21",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-n007",
       "source": "perks",
       "title": "Nordic Amber — 2 fyrir 1: 5 skipta rollershaper kort",
@@ -2555,45 +2581,6 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-n007",
       "expires": "Gildir mánudaga til föstudaga, kl. 08–20",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n008",
-      "source": "perks",
-      "title": "Fjórhjólaævintýri — 2 fyrir 1: Fjórhjólaferð fyrir tvo",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 241",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n008",
-      "expires": "Gildir alla daga",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n009",
-      "source": "perks",
-      "title": "Íslenski Barinn — 2 fyrir 1: Víking á krana",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n009",
-      "expires": "Gildir alla daga, kl. 22:30–00:30",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-n012",
-      "source": "perks",
-      "title": "Lebowski bar — 2 fyrir 1: Allir hamborgarar",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Nova · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-n012",
-      "expires": "Gildir sunnudaga til föstudaga, kl. 11–18",
       "listed_at": null
     }
   ]
