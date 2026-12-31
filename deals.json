@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T13:33:00Z",
+  "generated_at": "2026-12-31T22:53:05Z",
   "timezone": "UTC",
   "deal_count": 197,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 127,
-      "seconds": 3.31
+      "seconds": 3.05
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 45,
-      "seconds": 1.4
+      "seconds": 1.82
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.56
+      "seconds": 1.48
     },
     "filtered": {
       "before": 212,
@@ -465,19 +465,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16422",
-      "source": "hopkaup",
-      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
-      "price_isk": 18830,
-      "old_price_isk": 26900,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:16:20"
-    },
-    {
       "id": "hopkaup:16421",
       "source": "hopkaup",
       "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
@@ -489,6 +476,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:11:34"
+    },
+    {
+      "id": "hopkaup:16422",
+      "source": "hopkaup",
+      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
+      "price_isk": 18830,
+      "old_price_isk": 26900,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:16:20"
     },
     {
       "id": "hopkaup:16420",
@@ -816,19 +816,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16333",
-      "source": "hopkaup",
-      "title": "Ostborgari hjá XO",
-      "price_isk": 1679,
-      "old_price_isk": 2899,
-      "discount_pct": 42,
-      "category": "XO",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
-      "url": "https://www.hopkaup.is/XO_ostborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:57:57"
-    },
-    {
       "id": "hopkaup:16334",
       "source": "hopkaup",
       "title": "Kjúklingaborgari hjá Top Wings",
@@ -840,6 +827,19 @@
       "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
       "expires": null,
       "listed_at": "2026-11-09T09:58:07"
+    },
+    {
+      "id": "hopkaup:16333",
+      "source": "hopkaup",
+      "title": "Ostborgari hjá XO",
+      "price_isk": 1679,
+      "old_price_isk": 2899,
+      "discount_pct": 42,
+      "category": "XO",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16333/main/ostborgari-hja-xo-i-nordurturni-smaralindar-a-adeins-1-679-kr1794395949.jpg",
+      "url": "https://www.hopkaup.is/XO_ostborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:57:57"
     },
     {
       "id": "hopkaup:16330",
@@ -959,19 +959,6 @@
       "listed_at": "2026-10-24T00:00:00"
     },
     {
-      "id": "hopkaup:16271",
-      "source": "hopkaup",
-      "title": "3x30 min Sogæðameðferð fyrir fótleggi",
-      "price_isk": 11900,
-      "old_price_isk": 18000,
-      "discount_pct": 34,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
-      "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16272",
       "source": "hopkaup",
       "title": "Infrared verndarhjúpur",
@@ -981,6 +968,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
       "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16271",
+      "source": "hopkaup",
+      "title": "3x30 min Sogæðameðferð fyrir fótleggi",
+      "price_isk": 11900,
+      "old_price_isk": 18000,
+      "discount_pct": 34,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
+      "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
