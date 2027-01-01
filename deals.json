@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T04:12:51Z",
+  "generated_at": "2027-01-01T14:00:18Z",
   "timezone": "UTC",
   "deal_count": 190,
   "sources": {
     "hopkaup": {
       "ok": true,
       "count_raw": 118,
-      "seconds": 3.28
+      "seconds": 2.65
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 45,
-      "seconds": 1.43
+      "seconds": 1.52
     },
     "elko": {
       "ok": false,
@@ -26,7 +26,7 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.2
+      "seconds": 1.15
     },
     "filtered": {
       "before": 203,
@@ -101,6 +101,19 @@
       "listed_at": "2026-12-18T08:19:56"
     },
     {
+      "id": "hopkaup:16458",
+      "source": "hopkaup",
+      "title": "Daffodil hangandi eyrnalokkar",
+      "price_isk": 2094,
+      "old_price_isk": 3490,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16458/main/jolatilbod-daffodil-hangandi-eyrnalokkar-a-40-afslaetti-hja-ninitakk1797498331.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
+      "expires": null,
+      "listed_at": "2026-12-17T09:04:07"
+    },
+    {
       "id": "hopkaup:16456",
       "source": "hopkaup",
       "title": "Japanskur lakkaður skartgripakassi, Gullkímónó",
@@ -125,19 +138,6 @@
       "url": "https://www.hopkaup.is/ninitakk_snowfall_perlueyrnalokkar_jol26",
       "expires": null,
       "listed_at": "2026-12-17T09:03:44"
-    },
-    {
-      "id": "hopkaup:16458",
-      "source": "hopkaup",
-      "title": "Daffodil hangandi eyrnalokkar",
-      "price_isk": 2094,
-      "old_price_isk": 3490,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16458/main/jolatilbod-daffodil-hangandi-eyrnalokkar-a-40-afslaetti-hja-ninitakk1797498331.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_daffodil_eyrnalokkar_jol26",
-      "expires": null,
-      "listed_at": "2026-12-17T09:04:07"
     },
     {
       "id": "hopkaup:16455",
@@ -413,19 +413,6 @@
       "listed_at": "2026-12-10T14:39:16"
     },
     {
-      "id": "hopkaup:16425",
-      "source": "hopkaup",
-      "title": "Handgerð bambusbroska – hefðbundið kínverskt handverk",
-      "price_isk": 5694,
-      "old_price_isk": 9490,
-      "discount_pct": 40,
-      "category": "Nínitakk",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16425/main/jolatilbod-handgerd-bambusbroska-hefdbundid-kinverskt-handverk-a-40-afslaetti1796913723.jpg",
-      "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
-      "expires": null,
-      "listed_at": "2026-12-10T14:39:11"
-    },
-    {
       "id": "hopkaup:16426",
       "source": "hopkaup",
       "title": "Minoyaki keramikbollar – sett með 5 bollum, Evening Breeze",
@@ -437,6 +424,19 @@
       "url": "https://www.hopkaup.is/ninitakk_minoyaki_5_bolla_sett_jol26",
       "expires": null,
       "listed_at": "2026-12-10T14:39:12"
+    },
+    {
+      "id": "hopkaup:16425",
+      "source": "hopkaup",
+      "title": "Handgerð bambusbroska – hefðbundið kínverskt handverk",
+      "price_isk": 5694,
+      "old_price_isk": 9490,
+      "discount_pct": 40,
+      "category": "Nínitakk",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16425/main/jolatilbod-handgerd-bambusbroska-hefdbundid-kinverskt-handverk-a-40-afslaetti1796913723.jpg",
+      "url": "https://www.hopkaup.is/ninitakk_bambusbroska_jol26",
+      "expires": null,
+      "listed_at": "2026-12-10T14:39:11"
     },
     {
       "id": "hopkaup:16424",
@@ -465,19 +465,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16422",
-      "source": "hopkaup",
-      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
-      "price_isk": 18830,
-      "old_price_isk": 26900,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:16:20"
-    },
-    {
       "id": "hopkaup:16421",
       "source": "hopkaup",
       "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
@@ -489,6 +476,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:11:34"
+    },
+    {
+      "id": "hopkaup:16422",
+      "source": "hopkaup",
+      "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
+      "price_isk": 18830,
+      "old_price_isk": 26900,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16422/main/notaleg-nott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819930.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:16:20"
     },
     {
       "id": "hopkaup:16420",
@@ -2025,19 +2025,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-e03",
-      "source": "perks",
-      "title": "Dímon 11 — 2 fyrir 1 af matseðli",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-e03",
-      "expires": "Gildir sunnudaga til fimmtudaga, kl. 16–22 Einnota",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-e04",
       "source": "perks",
       "title": "Dirty burger & ribs — 20% af heildarreikningi",
@@ -2051,19 +2038,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-e06",
-      "source": "perks",
-      "title": "Hver Restaurant — 2 fyrir 1 af matseðli",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Arion Einkaklúbburinn · 810 Hveragerði",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-e06",
-      "expires": "Gildir sunnudaga til fimmtudaga, í hádeginu og á kvöldin Einnota",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-e09",
       "source": "perks",
       "title": "Krúska — 25% afsláttur af matseðli",
@@ -2074,45 +2048,6 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-e09",
       "expires": "Gildir mánudaga til laugardaga Einnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-e10",
-      "source": "perks",
-      "title": "Matarkjallarinn — 2 fyrir 1 af hádegisseðli",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-e10",
-      "expires": "Gildir þriðjudaga til fimmtudaga, kl. 12–14 Einnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-e11",
-      "source": "perks",
-      "title": "Rauða Húsið — 25% af heildarreikningi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 25,
-      "category": "Arion Einkaklúbburinn · 820 Eyrarbakki",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-e11",
-      "expires": "Gildir sunnudaga til fimmtudaga Einnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-e12",
-      "source": "perks",
-      "title": "Steikhúsið — 2 fyrir 1",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 50,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-e12",
-      "expires": "Gildir sunnudaga til fimmtudaga Einnota",
       "listed_at": null
     },
     {
@@ -2142,32 +2077,6 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-f03",
-      "source": "perks",
-      "title": "Dímon 11 — 15% af heildarreikningi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 15,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f03",
-      "expires": "Gildir sunnudaga til fimmtudaga Fjölnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-f05",
-      "source": "perks",
-      "title": "Fiskfélagið — 15% af heildarreikningi á kvöldin",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 15,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f05",
-      "expires": "Gildir sunnudaga til fimmtudaga, á kvöldin Fjölnota",
-      "listed_at": null
-    },
-    {
       "id": "perks:t-f07",
       "source": "perks",
       "title": "Gamla Reykjavík — 2 fyrir 1 af matseðli",
@@ -2178,19 +2087,6 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-f07",
       "expires": "Gildir mánudaga til föstudaga, kl. 12–16 Fjölnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-f10",
-      "source": "perks",
-      "title": "Hver Restaurant — 15% afsláttur af matseðli",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 15,
-      "category": "Arion Einkaklúbburinn · 810 Hveragerði",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f10",
-      "expires": "Gildir sunnudaga til fimmtudaga Fjölnota",
       "listed_at": null
     },
     {
@@ -2230,45 +2126,6 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-f19",
       "expires": "Gildir alla daga Fjölnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-f20",
-      "source": "perks",
-      "title": "Matarkjallarinn — 20% af heildarreikningi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 20,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f20",
-      "expires": "Gildir þriðjudaga til fimmtudaga Fjölnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-f21",
-      "source": "perks",
-      "title": "Olifa La Madre Pizza — 15% af heildarreikningi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 15,
-      "category": "Arion Einkaklúbburinn · 108 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f21",
-      "expires": "Gildir sunnudaga til fimmtudaga Fjölnota",
-      "listed_at": null
-    },
-    {
-      "id": "perks:t-f22",
-      "source": "perks",
-      "title": "OTO veitingahús — 25% af samsettum seðlum, Kaiseki og Miyabi",
-      "price_isk": null,
-      "old_price_isk": null,
-      "discount_pct": 25,
-      "category": "Arion Einkaklúbburinn · 101 Reykjavík",
-      "image": null,
-      "url": "https://perks.is/tilbod/#t-f22",
-      "expires": "Gildir miðvikudaga og fimmtudaga Fjölnota",
       "listed_at": null
     },
     {
@@ -2376,16 +2233,16 @@
       "listed_at": null
     },
     {
-      "id": "perks:t-f45",
+      "id": "perks:t-n001",
       "source": "perks",
-      "title": "Olifa La Madre Pizza — 2 fyrir 1 af pizzum í hádeginu",
+      "title": "Kopar Restaurant - við gömlu höfnina — 2 fyrir 1: Gin & tónik",
       "price_isk": null,
       "old_price_isk": null,
       "discount_pct": 50,
-      "category": "Arion Einkaklúbburinn · 108 Reykjavík",
+      "category": "Nova · 101 Reykjavík",
       "image": null,
-      "url": "https://perks.is/tilbod/#t-f45",
-      "expires": "Gildir þriðjudaga til fimmtudaga, kl. 11:30–14:30 Fjölnota",
+      "url": "https://perks.is/tilbod/#t-n001",
+      "expires": "Gildir föstudaga og laugardaga, kl. 17–20",
       "listed_at": null
     },
     {
@@ -2503,6 +2360,149 @@
       "image": null,
       "url": "https://perks.is/tilbod/#t-n022",
       "expires": "Gildir alla daga, kl. 17–18",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n024",
+      "source": "perks",
+      "title": "Pizza Popolare — 2 fyrir 1: Pizza Italiana Contemporanea",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n024",
+      "expires": "Gildir mánudaga til föstudaga, kl. 11:30–14",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n028",
+      "source": "perks",
+      "title": "Kopar Restaurant - við gömlu höfnina — 2 fyrir 1: Þriggja rétta fiskævintýri",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n028",
+      "expires": "Gildir alla daga, kl. 17–18:30",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n030",
+      "source": "perks",
+      "title": "Neó Pizza - Laugavegur — 2 fyrir 1: Slæsur",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n030",
+      "expires": "Gildir alla daga, 11:30–17 og 20–22",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n034",
+      "source": "perks",
+      "title": "Indian Food Box — 2 fyrir 1: Chicken Tikka Masala",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 200 Kópavogur",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n034",
+      "expires": "Gildir mánudaga til föstudaga, kl. 13–20",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n044",
+      "source": "perks",
+      "title": "MAR Seafood Reykjavík — 2 fyrir 1: Hádegistími = fiskitími!",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n044",
+      "expires": "Gildir mánudaga til laugardaga, kl. 11:30–15",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n052",
+      "source": "perks",
+      "title": "Laundromat — 2 fyrir 1: Borgari & franskar",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n052",
+      "expires": "Gildir mánudaga til föstudaga, kl. 18–20",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n053",
+      "source": "perks",
+      "title": "Vefjan — 2 fyrir 1: Turkish kebab",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 201 Kópavogur",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n053",
+      "expires": "Gildir alla daga, kl. 14–17",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n055",
+      "source": "perks",
+      "title": "Indian Food Box — 2 fyrir 1: Chicken Korma",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 112 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n055",
+      "expires": "Gildir þriðjudaga til sunnudaga, kl. 17–19",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n058",
+      "source": "perks",
+      "title": "Subway — 2 fyrir 1: Bátur, gos & kaka!",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 16 staðir · m.a. 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n058",
+      "expires": "Gildir mánudaga til föstudaga, kl. 14:30–17",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n063",
+      "source": "perks",
+      "title": "101 Bistro — 2 fyrir 1: Fiskur og franskar og pizzur",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n063",
+      "expires": "Gildir mánudaga til föstudaga, kl. 11–16",
+      "listed_at": null
+    },
+    {
+      "id": "perks:t-n066",
+      "source": "perks",
+      "title": "Matarkjallarinn — 2 fyrir 1: Aðalréttir í hádeginu",
+      "price_isk": null,
+      "old_price_isk": null,
+      "discount_pct": 50,
+      "category": "Nova · 101 Reykjavík",
+      "image": null,
+      "url": "https://perks.is/tilbod/#t-n066",
+      "expires": "Gildir mánudaga til föstudaga, kl. 11:30–14:30",
       "listed_at": null
     }
   ]
