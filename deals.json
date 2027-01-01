@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T22:53:05Z",
+  "generated_at": "2027-01-01T04:12:51Z",
   "timezone": "UTC",
-  "deal_count": 197,
+  "deal_count": 190,
   "sources": {
     "hopkaup": {
       "ok": true,
-      "count_raw": 127,
-      "seconds": 3.05
+      "count_raw": 118,
+      "seconds": 3.28
     },
     "aha": {
       "ok": false,
@@ -16,7 +16,7 @@
     "netto": {
       "ok": true,
       "count_raw": 45,
-      "seconds": 1.82
+      "seconds": 1.43
     },
     "elko": {
       "ok": false,
@@ -26,12 +26,12 @@
     "perks": {
       "ok": true,
       "count_raw": 40,
-      "seconds": 1.48
+      "seconds": 1.2
     },
     "filtered": {
-      "before": 212,
-      "after": 197,
-      "dropped": 15
+      "before": 203,
+      "after": 190,
+      "dropped": 13
     }
   },
   "deals": [
@@ -465,19 +465,6 @@
       "listed_at": "2026-12-08T13:02:39"
     },
     {
-      "id": "hopkaup:16421",
-      "source": "hopkaup",
-      "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
-      "price_isk": 38850,
-      "old_price_isk": 55500,
-      "discount_pct": 30,
-      "category": "Sker Restaurant & Hótel Vest Mar",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16421/main/saelkeranott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819906.jpg",
-      "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
-      "expires": null,
-      "listed_at": "2026-12-08T10:11:34"
-    },
-    {
       "id": "hopkaup:16422",
       "source": "hopkaup",
       "title": "Notaleg nótt á Snæfellsnesi: 1 nótt fyrir tvo með móttökugjöf",
@@ -489,6 +476,19 @@
       "url": "https://www.hopkaup.is/sker_vestmar_notaleg_nott_jol26",
       "expires": null,
       "listed_at": "2026-12-08T10:16:20"
+    },
+    {
+      "id": "hopkaup:16421",
+      "source": "hopkaup",
+      "title": "Sælkeranótt á Snæfellsnesi: gisting og 4ra rétta kvöldverður",
+      "price_isk": 38850,
+      "old_price_isk": 55500,
+      "discount_pct": 30,
+      "category": "Sker Restaurant & Hótel Vest Mar",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16421/main/saelkeranott-a-snaefellsnesi-gisting-fyrir-tvo-i-deluxe-herbergi-a-hotel-vest1796819906.jpg",
+      "url": "https://www.hopkaup.is/sker_vestmar_saelkeranott_a_snaefellsnesi_jol26",
+      "expires": null,
+      "listed_at": "2026-12-08T10:11:34"
     },
     {
       "id": "hopkaup:16420",
@@ -699,19 +699,6 @@
       "listed_at": "2026-12-01T00:00:00"
     },
     {
-      "id": "hopkaup:16373",
-      "source": "hopkaup",
-      "title": "FJÖLSKYLDAN MÍN glös – stök glös og servíettur",
-      "price_isk": 875,
-      "old_price_isk": 1750,
-      "discount_pct": 50,
-      "category": "Living Iceland",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16373/main/black-friday-og-cyber-monday-tilbod-fjolskyldan-min-glos-fra-ihanna-home-fjogur1795435905.jpg",
-      "url": "https://www.hopkaup.is/ihanna_fjolskyldan_min_jol26",
-      "expires": null,
-      "listed_at": "2026-12-01T00:00:00"
-    },
-    {
       "id": "hopkaup:16369",
       "source": "hopkaup",
       "title": "Pottréttur hjá Mama",
@@ -816,19 +803,6 @@
       "listed_at": "2026-11-09T13:23:24"
     },
     {
-      "id": "hopkaup:16334",
-      "source": "hopkaup",
-      "title": "Kjúklingaborgari hjá Top Wings",
-      "price_isk": 1769,
-      "old_price_isk": 2990,
-      "discount_pct": 41,
-      "category": "Top Wings",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16334/main/kjuklingaborgari-ad-eigin-vali-hja-top-wings-i-gardinum-matholl-i-smaralind-a1794218699.jpg",
-      "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
-      "expires": null,
-      "listed_at": "2026-11-09T09:58:07"
-    },
-    {
       "id": "hopkaup:16333",
       "source": "hopkaup",
       "title": "Ostborgari hjá XO",
@@ -842,6 +816,19 @@
       "listed_at": "2026-11-09T09:57:57"
     },
     {
+      "id": "hopkaup:16334",
+      "source": "hopkaup",
+      "title": "Kjúklingaborgari hjá Top Wings",
+      "price_isk": 1769,
+      "old_price_isk": 2990,
+      "discount_pct": 41,
+      "category": "Top Wings",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16334/main/kjuklingaborgari-ad-eigin-vali-hja-top-wings-i-gardinum-matholl-i-smaralind-a1794218699.jpg",
+      "url": "https://www.hopkaup.is/TopWings_kjuklingaborgari_26",
+      "expires": null,
+      "listed_at": "2026-11-09T09:58:07"
+    },
+    {
       "id": "hopkaup:16330",
       "source": "hopkaup",
       "title": "Eufy E40 myndavélakerfi - Þú sparar 22.000 kr.",
@@ -853,19 +840,6 @@
       "url": "https://www.hopkaup.is/hafis_eufy_myndavel_E40",
       "expires": null,
       "listed_at": "2026-11-08T17:03:30"
-    },
-    {
-      "id": "hopkaup:16327",
-      "source": "hopkaup",
-      "title": "Volcano Express í Hörpu – finndu hitann og kraftinn!",
-      "price_isk": 2793,
-      "old_price_isk": 3990,
-      "discount_pct": 30,
-      "category": "Volcano Express",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16327/main/mognud-eldfjallaupplifun-a-einstoku-tilbodsverdi1793455646.jpg",
-      "url": "https://www.hopkaup.is/volcanoexpress_jol26",
-      "expires": null,
-      "listed_at": "2026-11-30T23:59:00"
     },
     {
       "id": "hopkaup:16308",
@@ -959,19 +933,6 @@
       "listed_at": "2026-10-24T00:00:00"
     },
     {
-      "id": "hopkaup:16272",
-      "source": "hopkaup",
-      "title": "Infrared verndarhjúpur",
-      "price_isk": 4690,
-      "old_price_isk": 6700,
-      "discount_pct": 30,
-      "category": "Heilsa & Útlit",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
-      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T21:00:00"
-    },
-    {
       "id": "hopkaup:16271",
       "source": "hopkaup",
       "title": "3x30 min Sogæðameðferð fyrir fótleggi",
@@ -981,6 +942,19 @@
       "category": "Heilsa & Útlit",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16271/main/3x30-min-sogaedamedferd-fyrir-fotleggi-medferdin-dregur-ur-sogaedabolgum1770206140.jpg",
       "url": "https://www.hopkaup.is/heilsa_utlit_sogaedastigvel_jol26",
+      "expires": null,
+      "listed_at": "2026-10-31T21:00:00"
+    },
+    {
+      "id": "hopkaup:16272",
+      "source": "hopkaup",
+      "title": "Infrared verndarhjúpur",
+      "price_isk": 4690,
+      "old_price_isk": 6700,
+      "discount_pct": 30,
+      "category": "Heilsa & Útlit",
+      "image": "https://admin.hopkaup.is/images/hopkaup_is/16272/main/a-45-minutum-i-verndarhjupnum-endurnaerist-likami-og-sal-a-medan-thu-slappar-af1770211015.jpg",
+      "url": "https://www.hopkaup.is/heilsaogutlit_verndarhjupur_jol26",
       "expires": null,
       "listed_at": "2026-10-31T21:00:00"
     },
@@ -1193,19 +1167,6 @@
       "listed_at": "2026-10-31T20:05:57"
     },
     {
-      "id": "hopkaup:16237",
-      "source": "hopkaup",
-      "title": "Sérhönnuð jólakort með umslögum",
-      "price_isk": 3520,
-      "old_price_isk": 6400,
-      "discount_pct": 45,
-      "category": "Samskipti",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16237/main/personuleg-jolakort-asamt-umslogum-vid-bjodum-upp-a-20-40-60-eda-80-kort-i-pakka1761909801.jpg",
-      "url": "https://www.hopkaup.is/samskipti_jolakort_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T20:05:46"
-    },
-    {
       "id": "hopkaup:16236",
       "source": "hopkaup",
       "title": "Strigaprentun hjá Samskiptum",
@@ -1219,19 +1180,6 @@
       "listed_at": "2026-10-31T20:05:34"
     },
     {
-      "id": "hopkaup:16235",
-      "source": "hopkaup",
-      "title": "Persónulegt jólaskraut (3 stk)",
-      "price_isk": 2994,
-      "old_price_isk": 4990,
-      "discount_pct": 40,
-      "category": "Samskipti",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16235/main/gerdu-jolaskreytingarnar-personulegri-med-serhonnudu-jolaskrauti-x3-fra1730291136.jpg",
-      "url": "https://www.hopkaup.is/samskipti_skraut_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T20:05:24"
-    },
-    {
       "id": "hopkaup:16234",
       "source": "hopkaup",
       "title": "Persónulegir seglar (3 í pakka)",
@@ -1243,19 +1191,6 @@
       "url": "https://www.hopkaup.is/samskipti_seglar_jol26",
       "expires": null,
       "listed_at": "2026-10-31T20:05:14"
-    },
-    {
-      "id": "hopkaup:16233",
-      "source": "hopkaup",
-      "title": "Snjókúla",
-      "price_isk": 2700,
-      "old_price_isk": 4500,
-      "discount_pct": 40,
-      "category": "Samskipti",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16233/main/snjokula-er-frabaer-og-einstok-gjof-sem-kemur-skemmtilega-a-ovart1761911822.jpg",
-      "url": "https://www.hopkaup.is/samskipti_snjokula_jol26",
-      "expires": null,
-      "listed_at": "2026-10-31T20:05:04"
     },
     {
       "id": "hopkaup:16232",
@@ -1293,19 +1228,6 @@
       "category": "Litmynd",
       "image": "https://admin.hopkaup.is/images/hopkaup_is/16229/main/myndataka-fyrir-verdandi-foreldra-fermingar-utskriftar-eda-barnamyndataka-hja1738842718.jpg",
       "url": "https://www.hopkaup.is/litmynd_fermingarmyndataka_jol26",
-      "expires": null,
-      "listed_at": "2026-10-08T00:00:00"
-    },
-    {
-      "id": "hopkaup:16228",
-      "source": "hopkaup",
-      "title": "Myndataka + stækkanir og jólakort",
-      "price_isk": 31955,
-      "old_price_isk": 45650,
-      "discount_pct": 30,
-      "category": "Litmynd",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16228/main/fardu-med-fjolskylduna-i-myndatoku-fyrir-jolin-myndataka-hja-litmynd-ein-15-x-211728054520.jpg",
-      "url": "https://www.hopkaup.is/litmynd_myndataka_jolakort_jol26",
       "expires": null,
       "listed_at": "2026-10-08T00:00:00"
     },
@@ -1516,19 +1438,6 @@
       "url": "https://www.hopkaup.is/BLIK_brons_2026",
       "expires": null,
       "listed_at": "2026-02-05T13:25:43"
-    },
-    {
-      "id": "hopkaup:16012",
-      "source": "hopkaup",
-      "title": "Súpa dagsins",
-      "price_isk": 1245,
-      "old_price_isk": 2490,
-      "discount_pct": 50,
-      "category": "Andrez",
-      "image": "https://admin.hopkaup.is/images/hopkaup_is/16012/main/supa-dagsins-a-andrez-i-borgartuni-291765969152.jpg",
-      "url": "https://www.hopkaup.is/andrez_soup_26",
-      "expires": null,
-      "listed_at": "2025-12-18T00:00:00"
     },
     {
       "id": "hopkaup:15985",
